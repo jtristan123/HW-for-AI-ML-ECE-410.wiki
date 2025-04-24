@@ -1,10 +1,10 @@
-# Heilmeier questions
+# Heilmeier questions (rough draft)
 * What are you trying to do? Articulate your objectives using absolutely no jargon.
-
+ Use OpenCV and Tensorflowlite to pick up soccer cones
 * How is it done today, and what are the limits of current practice?
-
+ better FPS
 * What is new in your approach and why do you think it will be successful?
-
+ I havent never in my life used an accelerator or TPU
 * Who cares? If you are successful, what difference will it make?
 
 * What are the risks?
