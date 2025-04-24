@@ -37,7 +37,7 @@ I guess by the opcode
 [Instruction_Comparison_Across_Workloads.csv](https://github.com/user-attachments/files/19880993/Instruction_Comparison_Across_Workloads.csv)
 
 here is a graph rep
-![output](https://github.com/user-attachments/assets/e526e849-53e9-4ba2-bcac-adfabc2d8799)
+![output (1)](https://github.com/user-attachments/assets/115cbd85-9c8d-4c5c-923e-ad08575e1e56)
 
 
 
