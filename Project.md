@@ -7,7 +7,7 @@
   better FPS
 * What is new in your approach and why do you think it will be successful?
  
-  Never in my life used an accelerator or TPU
+  Never in my life used an accelerator Im think of a TPU 
 * Who cares? If you are successful, what difference will it make?
 
 * What are the risks?
