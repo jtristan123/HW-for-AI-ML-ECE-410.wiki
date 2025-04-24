@@ -20,13 +20,13 @@ What's the Point of Bytecode?
 **Parallelism Insight:** You can figure out what parts are dependent vs. independent — handy for mapping to CPU/GPU cores.
 
 after running the python bytecode, it ran on the LLM I got this
-LOAD_CONST              # Load constants like 0, 5
-IMPORT_NAME             # Import scipy.integrate
-IMPORT_FROM             # Grab solve_ivp from scipy.integrate
-STORE_FAST              # Store variables like t_span, y0, solution
-LOAD_METHOD + CALL      # Call functions like np.linspace and solve_ivp
-BUILD_TUPLE             # Combine solution.t and solution.y
-RETURN_VALUE            # Return result
+`LOAD_CONST              # Load constants like 0, 5`
+`IMPORT_NAME             # Import scipy.integrate`
+`IMPORT_FROM             # Grab solve_ivp from scipy.integrate`
+`STORE_FAST              # Store variables like t_span, y0, solution`
+`LOAD_METHOD + CALL      # Call functions like np.linspace and solve_ivp`
+`BUILD_TUPLE             # Combine solution.t and solution.y`
+`RETURN_VALUE            # Return result`
 
 Now can I guess what virtual machine python is using by just looking at the bytecode............
 I guess by the opcode
