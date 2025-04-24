@@ -1,7 +1,7 @@
 # Heilmeier questions (rough draft)
 * What are you trying to do? Articulate your objectives using absolutely no jargon.
 
-  Use OpenCV and Tensorflowlite to pick up soccer cones mb computer vision or reinforcement learning robotics control
+  Use OpenCV and Tensorflowlite to pick up soccer cones mb computer vision or apply reinforcement learning to robotics control
 * How is it done today, and what are the limits of current practice?
   
   better FPS 
