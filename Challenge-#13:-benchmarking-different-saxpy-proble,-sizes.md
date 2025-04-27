@@ -7,5 +7,23 @@
 * modify CUDA code
 * profile and optimize the implementation
 * compare and visualize the performance
+### WHAT IS CUDA?
+soo cuda is to program NVIDIA GPUS to run calculations at the same time in parallel
+### what is SAXPY problems?
+AX + Y its math for the GPU to compute
 # Tasks:
+set up CUDA development environment first time doing this lets see how it goes
+good thing I have a GPU 1660ti, (dreaming of a 50 series)
+
+after speading hours on setting up the evnment
+I GOT CUDA ON VSCODE!! 
+![cudaonvs](https://github.com/user-attachments/assets/9a7d1fa2-56b7-466f-b438-acd226a9b5ae)
+
+
+
+
+
+
+
+
 
