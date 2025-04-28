@@ -8,3 +8,5 @@ under construction
 [Challenge #5](https://github.com/jtristan123/ECE-410-HW-for-AI-ML/wiki/Challenge-5)
 
 [Challenge #9](https://github.com/jtristan123/ECE-410-HW-for-AI-ML/wiki/Challenge-%239)
+
+[Challenge #13](https://github.com/jtristan123/ECE-410-HW-for-AI-ML/wiki/Challenge-%2313:-benchmarking-different-saxpy-proble,-sizes)
