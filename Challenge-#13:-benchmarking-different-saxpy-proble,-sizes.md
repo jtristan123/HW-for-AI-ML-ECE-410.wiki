@@ -18,8 +18,15 @@ good thing I have a GPU 1660ti, (dreaming of a 50 series)
 after speading hours on setting up the evnment
 I GOT CUDA ON VSCODE!! 
 ![cudaonvs](https://github.com/user-attachments/assets/9a7d1fa2-56b7-466f-b438-acd226a9b5ae)
+# Testing Results:
+Testing it and execution time:
+From 2^N, N = 15, 16, ... 25
 
+![Untitled](https://github.com/user-attachments/assets/f4df7f17-fcd4-493d-879c-e7425c3470a9)
 
+# Bar Plot:
+Question:
+Why is the low 2^15 slower than the rest?
 
 
 
