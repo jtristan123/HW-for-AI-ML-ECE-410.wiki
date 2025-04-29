@@ -25,6 +25,9 @@ From 2^N, N = 15, 16, ... 25
 ![Untitled](https://github.com/user-attachments/assets/f4df7f17-fcd4-493d-879c-e7425c3470a9)
 
 # Bar Plot:
+
+![3](https://github.com/user-attachments/assets/ed9e52ef-875b-46cc-ba8a-55f743f12b9a)
+
 Question:
 Why is the low 2^15 slower than the rest?
 
