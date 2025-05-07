@@ -8,14 +8,12 @@ test performance with different sorting sizes
 design a systolic array that can bubble sort
 review bubble sort and learn about systolic array
 
-vibe code using python and test
-`#!/usr/bin/env python3
-
-import random
-import time
-import pandas as pd
-
-def bubble_sort(arr):
+vibe code using python and test:
+   
+    `import random 
+    import time 
+    import pandas as pd
+    def bubble_sort(arr):
     """
     Perform bubble sort on a list and return the sorted list.
     """
@@ -29,7 +27,7 @@ def bubble_sort(arr):
                 a[j], a[j + 1] = a[j + 1], a[j]
     return a
 
-def main():
+    def main():
     # List of sizes to test — feel free to adjust or extend
     sizes = [50, 100, 200, 500, 1000]
 
@@ -53,7 +51,7 @@ def main():
     print(f"Results written to {output_csv}\n")
     print(df)
 
-if __name__ == '__main__':
-    main()`
+    if __name__ == '__main__':
+    main() `
 
 # Evaluate:
