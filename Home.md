@@ -12,3 +12,5 @@ under construction
 [Challenge #13](https://github.com/jtristan123/ECE-410-HW-for-AI-ML/wiki/Challenge-%2313:-benchmarking-different-saxpy-proble,-sizes)
 
 [Challenge #14](https://github.com/jtristan123/ECE-410-HW-for-AI-ML/wiki/Challenge-%2314:-Fibonacci-sequence-in-CUDA)
+
+[Challenge #20 SPICE and Crossbar matrix](https://github.com/jtristan123/ECE-410-HW-for-AI-ML/wiki/Challenge-%2320-SPICE-and-Crossbar-matrix)
