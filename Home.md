@@ -4,9 +4,10 @@ Hello! This wiki is intended to document everything I produce in this class.
   <img src="https://github.com/user-attachments/assets/2854a634-8f2c-492c-9192-32ffd5ae3bc2" alt="My right-aligned image" />
 </p>
 
-## ABOUT:
-Hello My name is Josue
-this is new, I dont know a thing about AI/ML and the hardware
+## ABOUT ME:
+Hello! My name is Josue. 
+
+I’m new to AI/ML and hardware, but I’m eager to learn.
 but I can learn
 # lets get to work and learn
 
