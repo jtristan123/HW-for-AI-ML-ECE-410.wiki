@@ -13,4 +13,6 @@ under construction
 
 [Challenge #14](https://github.com/jtristan123/ECE-410-HW-for-AI-ML/wiki/Challenge-%2314:-Fibonacci-sequence-in-CUDA)
 
+[Challenge #17 bubble sort](https://github.com/jtristan123/ECE-410-HW-for-AI-ML/wiki/Challenge-%2317:-Systolic-array)
+
 [Challenge #20 SPICE and Crossbar matrix](https://github.com/jtristan123/ECE-410-HW-for-AI-ML/wiki/Challenge-%2320-SPICE-and-Crossbar-matrix)
