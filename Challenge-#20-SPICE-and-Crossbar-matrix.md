@@ -15,5 +15,5 @@ using the code of ChatGPT is:
   
 <img width="584" alt="Screenshot 2025-05-07 at 3 27 12 PM" src="https://github.com/user-attachments/assets/fc25ecf4-c36e-4c20-aa49-0e730a9e4db2" />
 
-​	
+​now how do I demonstrate it?
  
