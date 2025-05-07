@@ -1,0 +1,1 @@
+# I dont know a thing about SPICE code or what a resistive crossbar is
