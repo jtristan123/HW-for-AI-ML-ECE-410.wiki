@@ -5,7 +5,9 @@ project files:
 
 below is the fixed resistances for the crossbar
 
-<img width="343" alt="crossbar res" src="https://github.com/user-attachments/assets/b9f0f3bd-474e-4531-b7c3-a1a1c0acffba" />
+<img width="343" alt="crossbar res" src="https://github.com/user-attachments/assets/b9f0f3bd-474e-4531-b7c3-a1a1c0acffba" /> `X`
+<img width="180" alt="Screenshot 2025-05-07 at 3 36 03 PM" src="https://github.com/user-attachments/assets/7ea2b687-9bf8-4412-95cf-7619d8d4872b" />
+
 
 so the resulting output currents represents the product of the 4x1 input vector and the 4x4 weight matrix (dot product)
 
