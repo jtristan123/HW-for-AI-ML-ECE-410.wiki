@@ -17,22 +17,26 @@ Hello! My name is Josue.
 I’m new to AI/ML and hardware, but I’m eager to learn.
 but I can learn
 # lets get to work and learn
-
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/ef323c29-3030-41b4-a31e-b2b6edcc44cb" alt="My centered image" />
-</p>
-
-
-***
 # Weekly Challenges, click to see more
+
+<div style="overflow: auto;">
+  <img 
+    src="https://github.com/user-attachments/assets/ef323c29-3030-41b4-a31e-b2b6edcc44cb" 
+    alt="Descriptive alt text" 
+    style="float: right; margin: 0 0 1em 1em;"
+    align="right"
+  />
+  <p>
 
 * [Challenge #5](https://github.com/jtristan123/ECE-410-HW-for-AI-ML/wiki/Challenge-5)
 * [Challenge #9 (project)](https://github.com/jtristan123/ECE-410-HW-for-AI-ML/wiki/Challenge-%239)
 
-[Challenge #13](https://github.com/jtristan123/ECE-410-HW-for-AI-ML/wiki/Challenge-%2313:-benchmarking-different-saxpy-proble,-sizes)
+* [Challenge #13](https://github.com/jtristan123/ECE-410-HW-for-AI-ML/wiki/Challenge-%2313:-benchmarking-different-saxpy-proble,-sizes)
 
-[Challenge #14](https://github.com/jtristan123/ECE-410-HW-for-AI-ML/wiki/Challenge-%2314:-Fibonacci-sequence-in-CUDA)
+* [Challenge #14](https://github.com/jtristan123/ECE-410-HW-for-AI-ML/wiki/Challenge-%2314:-Fibonacci-sequence-in-CUDA)
 
-[Challenge #17 bubble sort and sysolic array](https://github.com/jtristan123/ECE-410-HW-for-AI-ML/wiki/Challenge-%2317:--Bubble-sort-and-Systolic-array)
+* [Challenge #17 bubble sort and sysolic array](https://github.com/jtristan123/ECE-410-HW-for-AI-ML/wiki/Challenge-%2317:--Bubble-sort-and-Systolic-array)
 
-[Challenge #20 SPICE and Crossbar matrix](https://github.com/jtristan123/ECE-410-HW-for-AI-ML/wiki/Challenge-%2320-SPICE-and-Crossbar-matrix)
+* [Challenge #20 SPICE and Crossbar matrix](https://github.com/jtristan123/ECE-410-HW-for-AI-ML/wiki/Challenge-%2320-SPICE-and-Crossbar-matrix)
+  </p>
+</div>
