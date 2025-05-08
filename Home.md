@@ -28,7 +28,7 @@ but I can learn
   />
   <p>
 
-* [Challenge #5 ode solver](https://github.com/jtristan123/ECE-410-HW-for-AI-ML/wiki/Challenge-5)
+* [Challenge #5 ode solver](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%235)
 * [Challenge #9 (project)](https://github.com/jtristan123/ECE-410-HW-for-AI-ML/wiki/Challenge-%239)
 
 * [Challenge #13 add matrixs CUDA](https://github.com/jtristan123/ECE-410-HW-for-AI-ML/wiki/Challenge-%2313:-benchmarking-different-saxpy-proble,-sizes)
