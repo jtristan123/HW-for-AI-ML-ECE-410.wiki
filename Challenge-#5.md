@@ -39,10 +39,7 @@ I guess by the opcode
 ### here is a graph rep
 ![output (1)](https://github.com/user-attachments/assets/115cbd85-9c8d-4c5c-923e-ad08575e1e56)
 
-
-
-
-
+![5bargraph](https://github.com/user-attachments/assets/500d31ab-701b-49af-b119-66646bc0a9f9)
 
 
 
