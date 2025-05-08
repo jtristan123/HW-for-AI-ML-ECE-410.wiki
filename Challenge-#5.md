@@ -41,7 +41,8 @@ I guess by the opcode
 
 ![5bargraph](https://github.com/user-attachments/assets/500d31ab-701b-49af-b119-66646bc0a9f9)
 
-
+### Summary Table
+![sumtalbe](https://github.com/user-attachments/assets/66d6766e-80bc-4c31-9d90-de78f686d2f3)
 
 
 
