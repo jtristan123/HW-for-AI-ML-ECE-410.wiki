@@ -28,12 +28,12 @@ but I can learn
   />
   <p>
 
-* [Challenge #5](https://github.com/jtristan123/ECE-410-HW-for-AI-ML/wiki/Challenge-5)
+* [Challenge #5 ode solver](https://github.com/jtristan123/ECE-410-HW-for-AI-ML/wiki/Challenge-5)
 * [Challenge #9 (project)](https://github.com/jtristan123/ECE-410-HW-for-AI-ML/wiki/Challenge-%239)
 
-* [Challenge #13](https://github.com/jtristan123/ECE-410-HW-for-AI-ML/wiki/Challenge-%2313:-benchmarking-different-saxpy-proble,-sizes)
+* [Challenge #13 add matrixs CUDA](https://github.com/jtristan123/ECE-410-HW-for-AI-ML/wiki/Challenge-%2313:-benchmarking-different-saxpy-proble,-sizes)
 
-* [Challenge #14](https://github.com/jtristan123/ECE-410-HW-for-AI-ML/wiki/Challenge-%2314:-Fibonacci-sequence-in-CUDA)
+* [Challenge #14 fibonacci CUDA](https://github.com/jtristan123/ECE-410-HW-for-AI-ML/wiki/Challenge-%2314:-Fibonacci-sequence-in-CUDA)
 
 * [Challenge #17 bubble sort and sysolic array](https://github.com/jtristan123/ECE-410-HW-for-AI-ML/wiki/Challenge-%2317:--Bubble-sort-and-Systolic-array)
 
