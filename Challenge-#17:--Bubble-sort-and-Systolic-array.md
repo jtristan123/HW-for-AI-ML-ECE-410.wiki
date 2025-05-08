@@ -58,4 +58,6 @@ vibe code using python and test:
 [bubble_sort_times.csv](https://github.com/user-attachments/files/20075511/bubble_sort_times.csv)
 
 ![bubblestuff table](https://github.com/user-attachments/assets/288ab656-51b1-4be2-b24e-c878704643f3)
+![bubbleebar](https://github.com/user-attachments/assets/0ce0a4a8-97f8-4aa1-9277-57fc580a3e4f)
+
 
