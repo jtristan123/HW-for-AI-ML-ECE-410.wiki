@@ -44,7 +44,10 @@ I guess by the opcode
 ### Summary Table
 ![sumtalbe](https://github.com/user-attachments/assets/66d6766e-80bc-4c31-9d90-de78f686d2f3)
 
+using cProflie and snakeviz:
 
+
+<img width="1293" alt="Screenshot 2025-05-09 at 2 16 21 AM" src="https://github.com/user-attachments/assets/a2196a5b-b886-4b61-a367-1c650e911669" />
 
 
 
