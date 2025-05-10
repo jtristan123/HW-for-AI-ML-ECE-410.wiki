@@ -5,3 +5,21 @@ Learning goals:
 * call graphs.
 * • Draw a high-level block diagram and/or flow chart of your algorithm (unless you can find one online).
 * • Get a first idea of what parts of your code would benefit from a HW acceleration.
+
+### cProfile
+```         1110093 function calls (1110065 primitive calls) in 0.398 seconds
+
+   Ordered by: cumulative time
+   List reduced from 136 to 10 due to restriction <10>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+      3/1    0.000    0.000    0.398    0.398 {built-in method builtins.exec}
+        1    0.000    0.000    0.398    0.398 GA.py:1(<module>)
+        1    0.021    0.021    0.396    0.396 GA.py:86(main)
+    15030    0.125    0.000    0.289    0.000 GA.py:42(mate)
+    62326    0.038    0.000    0.106    0.000 C:\Users\Skyline V2\AppData\Local\Programs\Python\Python312\Lib\random.py:341(choice)
+    32266    0.010    0.000    0.065    0.000 GA.py:24(mutated_genes)
+    62326    0.033    0.000    0.053    0.000 C:\Users\Skyline V2\AppData\Local\Programs\Python\Python312\Lib\random.py:242(_randbelow_with_getrandbits)
+   315786    0.047    0.000    0.047    0.000 {method 'append' of 'list' objects}
+   300600    0.033    0.000    0.033    0.000 {method 'random' of '_random.Random' objects}
+    15130    0.005    0.000    0.025    0.000 GA.py:20(__init__)```
