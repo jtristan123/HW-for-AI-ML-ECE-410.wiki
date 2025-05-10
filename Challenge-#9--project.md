@@ -37,6 +37,7 @@ The profile clearly shows the mate method and its associated random number calls
 
 
 ![snakeviz](https://github.com/user-attachments/assets/54e48b2f-c4d1-44cc-99b1-93b4a4cedaa0)
+### Next up what HW accelerator?
 
 
 
