@@ -23,3 +23,14 @@ Learning goals:
    315786    0.047    0.000    0.047    0.000 {method 'append' of 'list' objects}
    300600    0.033    0.000    0.033    0.000 {method 'random' of '_random.Random' objects}
     15130    0.005    0.000    0.025    0.000 GA.py:20(__init__)```
+
+### Where should I consider HW acceleration?
+The profile clearly shows the mate method and its associated random number calls (random.choice, random.random) are the primary candidates for hardware acceleration:
+
+* Mating (crossover & mutation): Could benefit greatly from specialized hardware, potentially parallelizing crossover computations and random operations.
+
+* Random number generation: Often a perfect candidate for hardware acceleration, especially with FPGA or dedicated chiplets.
+
+
+
+
