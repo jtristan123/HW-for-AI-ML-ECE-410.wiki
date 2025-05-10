@@ -38,6 +38,8 @@ The profile clearly shows the mate method and its associated random number calls
 
 ![snakeviz](https://github.com/user-attachments/assets/54e48b2f-c4d1-44cc-99b1-93b4a4cedaa0)
 ### Next up what HW accelerator?
+I guess I shounld run a test to see what kind of arithmetic instructions
+py_compile and dis and count how many of each instruction
 
 
 
