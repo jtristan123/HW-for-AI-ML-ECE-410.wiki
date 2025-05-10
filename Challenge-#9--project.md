@@ -9,6 +9,7 @@ Learning goals:
 [Geeksforgeeks.org provided the genetic algorithms background and information](https://www.geeksforgeeks.org/genetic-algorithms/)
 
 ### cProfile
+_cProfile the code by Geeksforgeeks_
 ```         1110093 function calls (1110065 primitive calls) in 0.398 seconds
 
    Ordered by: cumulative time
