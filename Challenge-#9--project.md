@@ -33,5 +33,8 @@ The profile clearly shows the mate method and its associated random number calls
 * Random number generation: Often a perfect candidate for hardware acceleration, especially with FPGA or dedicated chiplets.
 
 
+![snakeviz](https://github.com/user-attachments/assets/54e48b2f-c4d1-44cc-99b1-93b4a4cedaa0)
+
+
 
 
