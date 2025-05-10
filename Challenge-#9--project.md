@@ -6,6 +6,8 @@ Learning goals:
 * • Draw a high-level block diagram and/or flow chart of your algorithm (unless you can find one online).
 * • Get a first idea of what parts of your code would benefit from a HW acceleration.
 
+[Geeksforgeeks.org provided the genetic algorithms background and information](https://www.geeksforgeeks.org/genetic-algorithms/)
+
 ### cProfile
 ```         1110093 function calls (1110065 primitive calls) in 0.398 seconds
 
