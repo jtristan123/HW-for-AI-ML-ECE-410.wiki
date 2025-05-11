@@ -81,5 +81,29 @@ py_compile and dis and count how many of each instruction
 # Gameplan
 plan A:
 Instead of using the random libary, we can replace it with a LSFR to generate the numbers
+Using vibe coding to build a LFSR to plug into the GA.py code so every call to random,random() is driven by the LFSR from PyRTL
+Tool: PyRTL
+```
+import pyrtl
+
+# 1) Define LFSR register and taps (exactly as before)
+lfsr_reg = pyrtl.Register(bitwidth=16, name='lfsr_reg')
+lfsr_out = pyrtl.Output(name='lfsr_out')
+lfsr_out <<= lfsr_reg
+tap15 = lfsr_reg[15]; tap13 = lfsr_reg[13]
+tap12 = lfsr_reg[12]; tap10 = lfsr_reg[10]
+feedback = tap15 ^ tap13 ^ tap12 ^ tap10
+next_state = pyrtl.concat(lfsr_reg[14:0], feedback)
+lfsr_reg.next <<= pyrtl.select_reset(lfsr_reg, pyrtl.Const(0xACE1), next_state)
+
+# 2) Create a simulator for that LFSR
+sim = pyrtl.Simulation()
+
+# 3) Helper to get one fresh 16-bit word per call
+def hw_rand():  
+    sim.step({})                  # tick the LFSR one cycle
+    return sim.inspect('lfsr_out')
+
+```
 
 
