@@ -105,6 +105,7 @@ def hw_rand():
     return sim.inspect('lfsr_out')
 
 ```
-<div style="overflow:hidden;margin-left:auto;margin-right:auto;border-radius:10px;width:100%;max-width:909.84px;position:relative"><div style="width:100%;padding-bottom:75.39787215334563%"></div><iframe width="909.84" height="686" title="this is the PyRTL code for a LSFR" src="https://snappify.com/embed/bca82815-13cc-4325-8d18-674543884302/71708709-ff36-4956-9d4a-66b17dbcaa3a?responsive=1&b=1" allow="clipboard-write" allowfullscreen="" loading="lazy" style="background:linear-gradient(120deg,#F6D365FF,#FDA085FF);position:absolute;left:0;top:0;width:100%" frameborder="0"></iframe></div>
+
+[View the PyRTL LFSR code on Snappify](https://snappify.com/embed/bca82815-13cc-4325-8d18-674543884302)
 
 
