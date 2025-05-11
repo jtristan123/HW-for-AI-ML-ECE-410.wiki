@@ -38,6 +38,25 @@ The profile clearly shows the mate method and its associated random number calls
 
 ![snakeviz](https://github.com/user-attachments/assets/54e48b2f-c4d1-44cc-99b1-93b4a4cedaa0)
 ### Next up what HW accelerator?
+The mate function High-Level Block Diagram (Draw by Chatgpt)
+this is the block diagram of the mate algorithm and how it generates a new child
+```       
+          ┌─────────┐      ┌───────────────┐      ┌───────────┐
+Parent1 → │ Register│─────▶│               │─────▶│           │
+          └─────────┘      │               │       │           │
+                           │   Gene-by-Gene│       │           │
+          ┌─────────┐      │   Processing  │       │ Child Reg │
+Parent2 → │ Register│─────▶│     Unit      │─────▶│           │
+          └─────────┘      │               │       └───────────┘
+                           │               │
+                           └───────────────┘
+                                    ▲
+                                    │
+                              ┌──────────┐
+                              │  RNG     │
+                              └──────────┘
+
+```
 I guess I shounld run a test to see what kind of arithmetic instructions
 py_compile and dis and count how many of each instruction
 
