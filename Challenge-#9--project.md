@@ -111,3 +111,26 @@ def hw_rand():
 
 ![lsfrafter](https://github.com/user-attachments/assets/363c1b0a-d39a-46ea-94c0-92b4f5276402)
 
+but a mistake was made here is replacing all random.random and random.choice
+
+```
+Sat May 10 23:02:46 2025    profile_after1.prof
+
+         6284170 function calls (6255459 primitive calls) in 2.503 seconds
+
+   Ordered by: cumulative time
+   List reduced from 488 to 10 due to restriction <10>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+     36/1    0.000    0.000    2.503    2.503 {built-in method builtins.exec}
+        1    0.000    0.000    2.503    2.503 GA_LSFR.py:1(<module>)
+        1    0.006    0.006    2.423    2.423 GA_LSFR.py:70(main)
+    28408    0.019    0.000    2.369    0.000 GA_LSFR.py:28(hw_rand)
+    28408    0.218    0.000    2.317    0.000 C:\Users\Skyline V2\AppData\Local\Programs\Python\Python312\Lib\site-packages\pyrtl\simulation.py:188(step)
+     3780    0.020    0.000    1.731    0.000 GA_LSFR.py:55(mate)
+   482936    0.839    0.000    1.692    0.000 C:\Users\Skyline V2\AppData\Local\Programs\Python\Python312\Lib\site-packages\pyrtl\simulation.py:432(_execute)
+  1278977    0.287    0.000    0.445    0.000 C:\Users\Skyline V2\AppData\Local\Programs\Python\Python312\Lib\site-packages\pyrtl\wire.py:157(__hash__)
+   482936    0.131    0.000    0.238    0.000 C:\Users\Skyline V2\AppData\Local\Programs\Python\Python312\Lib\site-packages\pyrtl\simulation.py:441(<genexpr>)
+   482936    0.140    0.000    0.233    0.000 C:\Users\Skyline V2\AppData\Local\Programs\Python\Python312\Lib\site-packages\pyrtl\simulation.py:422(_sanitize)
+```
+
