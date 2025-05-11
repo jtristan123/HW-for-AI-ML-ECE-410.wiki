@@ -28,7 +28,11 @@ _cProfile the code by Geeksforgeeks_
     15130    0.005    0.000    0.025    0.000 GA.py:20(__init__)
 ```
 
+![prject9](https://github.com/user-attachments/assets/205b2b8f-18c4-4e62-9096-9f45b89420aa)
+most of the time is cumulative at the mate function
+but what in the mate function is casue it?
 ### Where should I consider HW acceleration?
+we have to answer this question, what in the mate function is casue it?
 The profile clearly shows the mate method and its associated random number calls (random.choice, random.random) are the primary candidates for hardware acceleration:
 
 * Mating (crossover & mutation): Could benefit greatly from specialized hardware, potentially parallelizing crossover computations and random operations.
