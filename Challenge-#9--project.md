@@ -29,6 +29,7 @@ _cProfile the code by Geeksforgeeks_
 ```
 
 Below is a code snippet of the mate funciton
+
 ![prject9](https://github.com/user-attachments/assets/205b2b8f-18c4-4e62-9096-9f45b89420aa)
 
 most of the time is cumulative at the mate function
