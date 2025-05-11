@@ -106,6 +106,7 @@ def hw_rand():
 
 ```
 <br clear="all" />
+
 ### Cprofile with LSFR using PyRTL
 
 ![lsfrafter](https://github.com/user-attachments/assets/363c1b0a-d39a-46ea-94c0-92b4f5276402)
