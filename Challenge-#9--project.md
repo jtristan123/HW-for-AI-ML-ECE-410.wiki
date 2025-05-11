@@ -38,11 +38,9 @@ Below is a code snippet of the mate funciton
     align="right"
   />
   <p>
-
- * most of the time is cumulative at the mate function
+ * most of the time is cumulatived at the mate function
  * The profile clearly shows the mate method and its associated random number calls (random.choice, random.random) are the primary candidates for 
- hardware acceleration
-  
+ hardware acceleration  
   </p>
 </div>
 
