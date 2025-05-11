@@ -9,6 +9,11 @@ Learning goals:
 (later)
 [Geeksforgeeks.org provided the genetic algorithms background and information](https://www.geeksforgeeks.org/genetic-algorithms/)
 
+* ## Tools
+* benchmark with **cProfile**, snakeviz plot data
+* Prototype in **PyRTL/MyHDL** for quick functional verification
+* Synthesize with **OpenLane** (ASIC) or vendor tools (FPGA)
+
 ### Cprofile
 _cProfile the code by Geeksforgeeks_
 ```         1110093 function calls (1110065 primitive calls) in 0.398 seconds
@@ -135,3 +140,36 @@ Sat May 10 23:02:46 2025    profile_after1.prof
 ```
 ![viz2](https://github.com/user-attachments/assets/e9805cf5-af18-4902-8fcb-02497be8aeb5)
 
+## WHY A LFSR?
+Offloading the random-number generation to a simple, high-throughput LFSR in a FPGA or ASIC means we no longer pay the software‐overhead of Python’s random.random() or random.choice(), and we can generate one (or several) random words every single clock cycle...hopefully
+
+16-bit LFSR in PyRTL
+```
+import pyrtl
+
+# --- 1. Define inputs/outputs & state register ---
+lfsr_reg = pyrtl.Register(bitwidth=16, name='lfsr_reg')
+lfsr_out = pyrtl.Output(name='lfsr_out')
+lfsr_out <<= lfsr_reg
+
+# taps: bits 15,13,12,10  (zero-based index)
+tap15 = lfsr_reg[15]
+tap13 = lfsr_reg[13]
+tap12 = lfsr_reg[12]
+tap10 = lfsr_reg[10]
+feedback = tap15 ^ tap13 ^ tap12 ^ tap10
+
+# next state: shift left, bring in feedback
+next_state = pyrtl.concat(lfsr_reg[14:0], feedback)
+lfsr_reg.next <<= pyrtl.select_reset(lfsr_reg, pyrtl.Const(0xACE1), next_state)
+
+# --- 2. Simulate and collect values ---
+sim = pyrtl.Simulation()
+random_words = []
+for cycle in range(100):         # generate 100 random words
+    sim.step({})                # tick the clock
+    random_words.append(sim.inspect('lfsr_out'))
+
+print(random_words[:10])         # first 10 random values
+
+```
