@@ -28,8 +28,6 @@ _cProfile the code by Geeksforgeeks_
     15130    0.005    0.000    0.025    0.000 GA.py:20(__init__)
 ```
 
-
-Below is a code snippet of the mate funciton
 <div style="overflow: auto;">
   <img
     src="https://github.com/user-attachments/assets/205b2b8f-18c4-4e62-9096-9f45b89420aa" 
@@ -38,22 +36,23 @@ Below is a code snippet of the mate funciton
     align="right"
   />
   <p>
- * most of the time is cumulatived at the mate function
- * The profile clearly shows the mate method and its associated random number calls (random.choice, random.random) are the primary candidates for 
- hardware acceleration  
+
+* Most of the time is cumulatived at the mate function
+* The profile clearly shows the mate method and its associated random number calls (random.choice, random.random) are the primary candidates for hardware acceleration
+* Taking a closer look at the mate function we can see random.random being called more than a few times and the append function
   </p>
 </div>
+<br clear="all" />
 
-
-### Where should I consider HW acceleration?
-we have to answer this question, what in the mate function is casue it?
+## Where should I consider HW acceleration?
+To answer this, we need to identify which part of the mate function is consuming the most time.
 
 * Mating (crossover & mutation): Could benefit greatly from specialized hardware, potentially parallelizing crossover computations and random operations.
 
 * Random number generation: Often a perfect candidate for hardware acceleration, especially with FPGA or dedicated chiplets.
 
 
-
+Using snkaeviz to get an interactive visualization of the profiler
 ![snakeviz](https://github.com/user-attachments/assets/54e48b2f-c4d1-44cc-99b1-93b4a4cedaa0)
 ### Next up what HW accelerator?
 The mate function High-Level Block Diagram (Draw by Chatgpt)
