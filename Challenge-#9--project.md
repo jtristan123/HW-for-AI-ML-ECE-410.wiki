@@ -29,14 +29,21 @@ _cProfile the code by Geeksforgeeks_
 ```
 
 Below is a code snippet of the mate funciton
-
-![prject9](https://github.com/user-attachments/assets/205b2b8f-18c4-4e62-9096-9f45b89420aa)
-
-most of the time is cumulative at the mate function
+<div style="overflow: auto;">
+  <img 
+    src="https://github.com/user-attachments/assets/205b2b8f-18c4-4e62-9096-9f45b89420aa" 
+    alt="Descriptive alt text" 
+    style="float: right; margin: 0 0 1em 1em;"
+    align="right"
+  />
+  <p>
+* most of the time is cumulative at the mate function
+* The profile clearly shows the mate method and its associated random number calls (random.choice, random.random) are the primary candidates for hardware acceleration
+  </p>
+</div>
 
 ### Where should I consider HW acceleration?
 we have to answer this question, what in the mate function is casue it?
-The profile clearly shows the mate method and its associated random number calls (random.choice, random.random) are the primary candidates for hardware acceleration:
 
 * Mating (crossover & mutation): Could benefit greatly from specialized hardware, potentially parallelizing crossover computations and random operations.
 
