@@ -106,7 +106,6 @@ def hw_rand():
 
 ```
 
-![LFSR PyRTL code](https://github.com/your-user/your-repo/raw/main/assets/lfsr.png)
-
+<script src="https://gist.github.com/jtristan123/4e383c4b11efbd7022d82aa990c709ff.js"></script>
 
 
