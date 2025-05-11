@@ -5,6 +5,7 @@ Learning goals:
 * call graphs.
 * • Draw a high-level block diagram and/or flow chart of your algorithm (unless you can find one online).
 * • Get a first idea of what parts of your code would benefit from a HW acceleration.
+## PROJECT INTRO
 
 [Geeksforgeeks.org provided the genetic algorithms background and information](https://www.geeksforgeeks.org/genetic-algorithms/)
 
