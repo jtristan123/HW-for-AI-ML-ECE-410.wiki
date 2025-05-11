@@ -106,6 +106,7 @@ def hw_rand():
 
 ```
 
-[View the PyRTL LFSR code on Snappify](https://snappify.com/embed/bca82815-13cc-4325-8d18-674543884302)
+![LFSR PyRTL code](https://github.com/your-user/your-repo/raw/main/assets/lfsr.png)
+
 
 
