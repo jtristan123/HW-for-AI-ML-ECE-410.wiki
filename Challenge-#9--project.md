@@ -107,6 +107,4 @@ def hw_rand():
 ```
 <br clear="all" />
 
-https://gist.github.com/jtristan123/4e383c4b11efbd7022d82aa990c709ff
-
 
