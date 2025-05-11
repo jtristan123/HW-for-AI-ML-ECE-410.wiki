@@ -105,7 +105,8 @@ def hw_rand():
     return sim.inspect('lfsr_out')
 
 ```
+<br clear="all" />
 
-<script src="https://gist.github.com/jtristan123/4e383c4b11efbd7022d82aa990c709ff.js"></script>
+https://gist.github.com/jtristan123/4e383c4b11efbd7022d82aa990c709ff
 
 
