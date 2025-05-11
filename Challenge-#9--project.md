@@ -133,4 +133,5 @@ Sat May 10 23:02:46 2025    profile_after1.prof
    482936    0.131    0.000    0.238    0.000 C:\Users\Skyline V2\AppData\Local\Programs\Python\Python312\Lib\site-packages\pyrtl\simulation.py:441(<genexpr>)
    482936    0.140    0.000    0.233    0.000 C:\Users\Skyline V2\AppData\Local\Programs\Python\Python312\Lib\site-packages\pyrtl\simulation.py:422(_sanitize)
 ```
+![viz2](https://github.com/user-attachments/assets/e9805cf5-af18-4902-8fcb-02497be8aeb5)
 
