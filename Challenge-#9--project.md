@@ -77,6 +77,8 @@ Parent2 → │ Register│─────▶│     Unit      │────�
 I guess I shounld run a test to see what kind of arithmetic instructions
 py_compile and dis and count how many of each instruction
 
-
+# Gameplan
+plan A:
+Instead of using the random libary, we can replace it with a LSFR to generate the numbers
 
 
