@@ -17,7 +17,8 @@ Hello! My name is Josue.
 I’m new to AI/ML and hardware, but I’m eager to learn.
 
 # lets get to work
-# Weekly Challenges, click to see more
+# Weekly Challenges, click to read more
+Challenges are updated weekly
 
 <div style="overflow: auto;">
   <img 
