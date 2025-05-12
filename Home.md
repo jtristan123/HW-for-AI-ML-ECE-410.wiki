@@ -15,8 +15,8 @@ Hello! This wiki is intended to document everything I produce in this class.
 Hello! My name is Josue. 
 
 I’m new to AI/ML and hardware, but I’m eager to learn.
-but I can learn
-# lets get to work and learn
+
+# lets get to work
 # Weekly Challenges, click to see more
 
 <div style="overflow: auto;">
