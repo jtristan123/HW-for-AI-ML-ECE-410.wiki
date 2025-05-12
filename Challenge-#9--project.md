@@ -84,7 +84,7 @@ I guess I shounld run a test to see what kind of arithmetic instructions
 py_compile and dis and count how many of each instruction
 
 # Gameplan
-plan A:
+plan A: How can we accelerate an algorithm?
 Instead of using the random libary, we can replace it with a LSFR to generate the numbers
 Using vibe coding to build a LFSR to plug into the GA.py code so every call to random,random() is driven by the LFSR from PyRTL
 Tool: PyRTL
@@ -173,3 +173,9 @@ for cycle in range(100):         # generate 100 random words
 print(random_words[:10])         # first 10 random values
 
 ```
+class notes: and questions to answer on the project:
+### What does LSFR do?
+### how will I built that chip?
+### HW/SW boundard
+### go beyond the AGRLO
+### GPU/TPU HW/SW co-design 
