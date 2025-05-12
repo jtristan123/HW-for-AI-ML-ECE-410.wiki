@@ -41,4 +41,3 @@ but I can learn
 * [Challenge #20 SPICE and Crossbar matrix](https://github.com/jtristan123/ECE-410-HW-for-AI-ML/wiki/Challenge-%2320-SPICE-and-Crossbar-matrix)
   </p>
 </div>
-hello
