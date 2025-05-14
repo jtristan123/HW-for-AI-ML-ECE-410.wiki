@@ -64,19 +64,19 @@ Using snkaeviz to get an interactive visualization of the profiler
 The mate function High-Level Block Diagram (Draw by Chatgpt)
 this is the block diagram of the mate algorithm and how it generates a new child
 ```       
-          ┌─────────┐      ┌───────────────┐       ┌───────────┐
-Parent1 → │ gene    │─────▶│               │─────▶│           │
+          ┌─────────┐      ┌───────────────┐      ┌───────────┐
+Parent1 → │ Register│─────▶│               │─────▶│           │
           └─────────┘      │               │       │           │
-                           │      MATE     │       │           │
-          ┌─────────┐      │               │       │ Child     │
-Parent2 → │ gene    │─────▶│               │─────▶│ (new sol) │
+                           │   Gene-by-Gene│       │           │
+          ┌─────────┐      │   Processing  │       │ Child Reg │
+Parent2 → │ Register│─────▶│     Unit      │─────▶│           │
           └─────────┘      │               │       └───────────┘
                            │               │
                            └───────────────┘
                                     ▲
                                     │
                               ┌──────────┐
-                              │ mutation │
+                              │  RNG     │
                               └──────────┘
 
 ```
@@ -179,3 +179,7 @@ class notes: and questions to answer on the project:
 ### HW/SW boundard
 ### go beyond the AGRLO
 ### GPU/TPU HW/SW co-design 
+### what do u want to improve? speed? 
+### make a generic block diargam for the chips/LSFR
+### a block input/output ALU but u need a memory and data transfer between and that's not what we won, and we don't have parailsim. how about a crossbar? what? some data conversation and other blocks the crossbar is one of the core iengdiens, spikingneruonetwork 
+all are event based 
