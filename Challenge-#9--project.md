@@ -183,3 +183,11 @@ class notes: and questions to answer on the project:
 ### make a generic block diargam for the chips/LSFR
 ### a block input/output ALU but u need a memory and data transfer between and that's not what we won, and we don't have parailsim. how about a crossbar? what? some data conversation and other blocks the crossbar is one of the core iengdiens, spikingneruonetwork 
 all are event based 
+what is the fast u can run the hw
+get the numbers for your blocks it is fast doesn't work for data size I have
+explore the limit of what u can do what u cant do
+how much time cal the troughtput 
+and intergate the commotion interface SPI BUS and more hand waving make some assumionts get a number both input/output 
+add up all these numbers 
+that checks all the boxes
+
