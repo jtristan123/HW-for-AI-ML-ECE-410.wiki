@@ -64,19 +64,19 @@ Using snkaeviz to get an interactive visualization of the profiler
 The mate function High-Level Block Diagram (Draw by Chatgpt)
 this is the block diagram of the mate algorithm and how it generates a new child
 ```       
-          ┌─────────┐      ┌───────────────┐      ┌───────────┐
-Parent1 → │ Register│─────▶│               │─────▶│           │
+          ┌─────────┐      ┌───────────────┐       ┌───────────┐
+Parent1 → │ gene    │─────▶│               │─────▶│           │
           └─────────┘      │               │       │           │
-                           │   Gene-by-Gene│       │           │
-          ┌─────────┐      │   Processing  │       │ Child Reg │
-Parent2 → │ Register│─────▶│     Unit      │─────▶│           │
+                           │      MATE     │       │           │
+          ┌─────────┐      │               │       │ Child     │
+Parent2 → │ gene    │─────▶│               │─────▶│           │
           └─────────┘      │               │       └───────────┘
                            │               │
                            └───────────────┘
                                     ▲
                                     │
                               ┌──────────┐
-                              │  RNG     │
+                              │ mutation │
                               └──────────┘
 
 ```
