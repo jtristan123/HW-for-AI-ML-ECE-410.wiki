@@ -22,6 +22,7 @@ Learning goals:
   <p>
 
 * The image on the right show the time and HW acceleration is only worth if less than T3
+* measure and take to account all Ts (T5,T6,T7) make sure to benchmark 
  </p>
 <br clear="all" />
 
