@@ -21,6 +21,7 @@ Learning goals:
   />
   <p>
 
+<br clear="all" />
 
 
 * ## Tools
