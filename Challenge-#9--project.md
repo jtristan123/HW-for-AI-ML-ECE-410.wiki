@@ -9,6 +9,9 @@ Learning goals:
 (later)
 [Geeksforgeeks.org provided the genetic algorithms background and information](https://www.geeksforgeeks.org/genetic-algorithms/)
 ## Project goal
+
+<br clear="all" />
+
 <div style="overflow: auto;">
   <img
     src="https://github.com/user-attachments/assets/96ca30f2-8d26-4b1c-a8a8-c5f251fb94f7" 
@@ -44,6 +47,7 @@ _cProfile the code by Geeksforgeeks_
    300600    0.033    0.000    0.033    0.000 {method 'random' of '_random.Random' objects}
     15130    0.005    0.000    0.025    0.000 GA.py:20(__init__)
 ```
+
 
 <div style="overflow: auto;">
   <img
