@@ -35,9 +35,10 @@ Learning goals:
 * benchmark with **cProfile**, snakeviz plot data
 * Prototype in **PyRTL/MyHDL** for quick functional verification
 * Synthesize with **OpenLane** (ASIC) or vendor tools (FPGA)
-### The code
+## The code
+here i talk about the code
 
-### Cprofile
+### cProfile
 _cProfile the code by Geeksforgeeks_
 ```         1110093 function calls (1110065 primitive calls) in 0.398 seconds
 
@@ -56,7 +57,6 @@ _cProfile the code by Geeksforgeeks_
    300600    0.033    0.000    0.033    0.000 {method 'random' of '_random.Random' objects}
     15130    0.005    0.000    0.025    0.000 GA.py:20(__init__)
 ```
-
 
 <div style="overflow: auto;">
   <img
