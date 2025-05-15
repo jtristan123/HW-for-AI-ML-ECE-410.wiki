@@ -20,7 +20,8 @@ Learning goals:
     align="right"
   />
   <p>
-
+* The image on the right show the time and HW acceleration si only worth if less than T3
+ </p>
 <br clear="all" />
 
 
