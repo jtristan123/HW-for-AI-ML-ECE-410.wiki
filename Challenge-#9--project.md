@@ -14,7 +14,7 @@ Learning goals:
 
 <div style="overflow: auto;">
   <img
-    src="https://github.com/user-attachments/assets/e5991303-afaf-4b47-ae0f-6a2e6d1f2b4b" 
+    src="https://github.com/user-attachments/assets/33623d0b-769c-4052-a0ab-698c6c630956" 
     alt="Descriptive alt text" 
     style="float: right; margin: 0 0 1em 1em;"
     align="right"
