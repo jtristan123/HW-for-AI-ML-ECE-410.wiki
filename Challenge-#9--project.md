@@ -21,7 +21,7 @@ Learning goals:
   />
   <p>
 
-* The image on the right show the time and HW acceleration si only worth if less than T3
+* The image on the right show the time and HW acceleration is only worth if less than T3
  </p>
 <br clear="all" />
 
