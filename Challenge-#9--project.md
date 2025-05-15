@@ -31,10 +31,11 @@ Learning goals:
 
 
 
-* ## Tools
+## Tools
 * benchmark with **cProfile**, snakeviz plot data
 * Prototype in **PyRTL/MyHDL** for quick functional verification
 * Synthesize with **OpenLane** (ASIC) or vendor tools (FPGA)
+### The code
 
 ### Cprofile
 _cProfile the code by Geeksforgeeks_
