@@ -9,7 +9,15 @@ Learning goals:
 (later)
 [Geeksforgeeks.org provided the genetic algorithms background and information](https://www.geeksforgeeks.org/genetic-algorithms/)
 ## Project goal
-![block](https://github.com/user-attachments/assets/96ca30f2-8d26-4b1c-a8a8-c5f251fb94f7)
+<div style="overflow: auto;">
+  <img
+    src="https://github.com/user-attachments/assets/96ca30f2-8d26-4b1c-a8a8-c5f251fb94f7" 
+    alt="Descriptive alt text" 
+    style="float: right; margin: 0 0 1em 1em;"
+    align="right"
+  />
+  <p>
+
 
 
 * ## Tools
