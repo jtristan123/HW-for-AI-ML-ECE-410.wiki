@@ -85,7 +85,7 @@ To answer this, we need to identify which part of the mate function is consuming
 
 Using snkaeviz to get an interactive visualization of the profiler
 ![snakeviz](https://github.com/user-attachments/assets/54e48b2f-c4d1-44cc-99b1-93b4a4cedaa0)
-### Next up what HW accelerator?
+### Next what kind HW accelerator?
 The mate function High-Level Block Diagram (Draw by Chatgpt)
 this is the block diagram of the mate algorithm and how it generates a new child
 ```       
