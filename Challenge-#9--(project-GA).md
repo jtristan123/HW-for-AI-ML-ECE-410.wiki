@@ -114,8 +114,25 @@ py_compile and dis and count how many of each instruction
 
 # Gameplan
 plan A: How can we accelerate an algorithm?
+<div style="overflow: auto;">
+  <img
+    src="https://github.com/user-attachments/assets/21af2196-158f-4c1d-9634-267006083b47" 
+    alt="Descriptive alt text" 
+    style="float: right; margin: 0 0 1em 1em;"
+    align="right"
+  />
+  <p>
+
 Instead of using the random libary, we can replace it with a LSFR to generate the numbers
 Using vibe coding to build a LFSR to plug into the GA.py code so every call to random,random() is driven by the LFSR from PyRTL
+  
+![1](https://github.com/user-attachments/assets/4ba70a91-99f8-4a53-873f-fe170e6e4e88)
+
+</p>
+</div>
+<br clear="all" />
+
+
 Tool: PyRTL
 ```
 import pyrtl
