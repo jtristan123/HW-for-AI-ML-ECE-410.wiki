@@ -71,6 +71,7 @@ _below is the output _cProfile of the GA code by Geeksforgeeks__
 * Most of the time is cumulatived at the mate function
 * The profile clearly shows the mate method and its associated random number calls (random.choice, random.random) are the primary candidates for hardware acceleration
 * Taking a closer look at the mate function we can see random.random being called more than a few times and the append function
+* how many times randoms is called and how long it take all and each? find T3
   </p>
 </div>
 <br clear="all" />
