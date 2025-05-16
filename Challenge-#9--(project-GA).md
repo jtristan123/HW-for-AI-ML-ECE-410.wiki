@@ -40,7 +40,7 @@ Learning goals:
 
 ## Finding where to improve
 
-_below is the output _cProfile the code by Geeksforgeeks__
+_below is the output _cProfile of the GA code by Geeksforgeeks__
 ```         1110093 function calls (1110065 primitive calls) in 0.398 seconds
 
    Ordered by: cumulative time
