@@ -39,8 +39,8 @@ Learning goals:
 here i talk about the code
 
 ### Finding where to improve
-> cProfile
-_cProfile the code by Geeksforgeeks_
+
+** below is the output _cProfile the code by Geeksforgeeks_**
 ```         1110093 function calls (1110065 primitive calls) in 0.398 seconds
 
    Ordered by: cumulative time
