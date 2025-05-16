@@ -36,11 +36,11 @@ Learning goals:
 * Prototype in **PyRTL/MyHDL** for quick functional verification
 * Synthesize with **OpenLane** (ASIC) or vendor tools (FPGA)
 ## The code
-here i talk about the code
+(here i talk about the code)
 
-### Finding where to improve
+## Finding where to improve
 
-** below is the output _cProfile the code by Geeksforgeeks_**
+_below is the output _cProfile the code by Geeksforgeeks__
 ```         1110093 function calls (1110065 primitive calls) in 0.398 seconds
 
    Ordered by: cumulative time
