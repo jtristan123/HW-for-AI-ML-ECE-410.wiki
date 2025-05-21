@@ -33,7 +33,7 @@ Challenges are updated weekly
 * [Challenge #9 (project)](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%239--(project-GA))
 * [Challenge #10: Identify bottlenecks using LLM!](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%2310:-Identify-bottlenecks-using-LLM!)
 * [Challenge #11 GPU acceleration forzenLake](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%2311:-GPU-acceleration)
-* [Challenge #12 picking tools (project GA) ](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%2311:-GPU-acceleration)
+* [Challenge #12 picking tools (project GA) ](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%2312-Picking-Tools-(project-GA))
 
 * [Challenge #13 add matrixs CUDA](https://github.com/jtristan123/ECE-410-HW-for-AI-ML/wiki/Challenge-%2313:-benchmarking-different-saxpy-proble,-sizes)
 
