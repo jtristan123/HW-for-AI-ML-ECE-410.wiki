@@ -47,3 +47,8 @@ using Chatgpt for a high-level view of where a SPI goes:
 |                       |                       |                          |
 +-----------------------+                       +--------------------------+
 ```
+## Next Step:
+ Replace shift_reg in your SPI slave with an LFSR
+
+Every 8-bit SPI read gives a new pseudo-random number
+Add another Python test to verify randomness in cocotb
