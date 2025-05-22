@@ -42,5 +42,6 @@ Challenges are updated weekly
 * [Challenge #17 bubble sort and sysolic array](https://github.com/jtristan123/ECE-410-HW-for-AI-ML/wiki/Challenge-%2317:--Bubble-sort-and-Systolic-array)
 
 * [Challenge #20 SPICE and Crossbar matrix](https://github.com/jtristan123/ECE-410-HW-for-AI-ML/wiki/Challenge-%2320-SPICE-and-Crossbar-matrix)
+* [Challenge #25 SPI interface](https://github.com/jtristan123/ECE-410-HW-for-AI-ML/wiki/Challenge-%2317:--Bubble-sort-and-Systolic-array)
   </p>
 </div>
