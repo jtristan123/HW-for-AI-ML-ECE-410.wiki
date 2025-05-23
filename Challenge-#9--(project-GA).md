@@ -259,6 +259,10 @@ LFSR Output  test_spi4.py[4]: 01100100
                                                         ** TESTS=1 PASS=1 FAIL=0 SKIP=0               1070.00           0.01     190731.38  **
                                                         **************************************************************************************
 ```
+above shows co-simute of SW and HW LSFR sending to python five PRNG
+
+***
+
 class notes: and questions to answer on the project:
 ### What does LSFR do?
 ### how will I built that chip?
