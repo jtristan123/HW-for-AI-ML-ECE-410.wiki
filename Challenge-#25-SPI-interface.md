@@ -69,3 +69,21 @@ Cocotb executes:
     - test_spi.py (your Python test code)
     - this drives & checks SPI behavior live
 ```
+
+## Output vibe coding with ChatGPT
+```
+Seeded LFSR with: 00001100
+LFSR Output  test_spi4.py[0]: 00001100
+LFSR Output  test_spi4.py[1]: 00001100
+LFSR Output  test_spi4.py[2]: 00011001
+LFSR Output  test_spi4.py[3]: 00110010
+LFSR Output  test_spi4.py[4]: 01100100
+  1070.00ns INFO     cocotb.regression                  spi_send_receive passed
+  1070.00ns INFO     cocotb.regression                  **************************************************************************************
+                                                        ** TEST                          STATUS  SIM TIME (ns)  REAL TIME (s)  RATIO (ns/s) **
+                                                        **************************************************************************************
+                                                        ** test_spi4.spi_send_receive     PASS        1070.00           0.00     436015.69  **
+                                                        **************************************************************************************
+                                                        ** TESTS=1 PASS=1 FAIL=0 SKIP=0               1070.00           0.01     190731.38  **
+                                                        **************************************************************************************
+```
