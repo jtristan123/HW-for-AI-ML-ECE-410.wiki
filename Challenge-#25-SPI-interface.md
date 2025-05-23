@@ -52,3 +52,20 @@ using Chatgpt for a high-level view of where a SPI goes:
 
 Every 8-bit SPI read gives a new pseudo-random number
 Add another Python test to verify randomness in cocotb
+## Flow chart
+```
+You run:           make
+        ↓
+Makefile calls:    cocotb
+        ↓
+Cocotb launches:   Icarus Verilog (simulator)
+        ↓
+Icarus compiles and runs:
+    - spi_slave.v (your Verilog module)
+    - hooks in cocotb’s Python logic
+
+        ↓
+Cocotb executes:
+    - test_spi.py (your Python test code)
+    - this drives & checks SPI behavior live
+```
