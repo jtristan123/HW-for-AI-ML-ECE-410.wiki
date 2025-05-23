@@ -219,6 +219,23 @@ for cycle in range(100):         # generate 100 random words
 print(random_words[:10])         # first 10 random values
 
 ```
+## Test FLow
+```
+You run:           make
+        ↓
+Makefile calls:    cocotb
+        ↓
+Cocotb launches:   Icarus Verilog (simulator)
+        ↓
+Icarus compiles and runs:
+    - spi_slave.v (your Verilog module)
+    - hooks in cocotb’s Python logic
+
+        ↓
+Cocotb executes:
+    - test_spi.py (your Python test code)
+    - this drives & checks SPI behavior live
+```
 class notes: and questions to answer on the project:
 ### What does LSFR do?
 ### how will I built that chip?
