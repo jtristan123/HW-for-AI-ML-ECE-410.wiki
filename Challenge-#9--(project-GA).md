@@ -224,7 +224,7 @@ what is SPI?
 why SPI?
 ## Testing fLow
 
-below is the flow diagram of all tools to test the LSFR and SPI
+below is the flow diagram of all tools to co-simulate the LSFR and SPI using python and verilog
 ```
 You run:           make
         ↓
