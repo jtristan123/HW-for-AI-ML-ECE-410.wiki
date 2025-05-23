@@ -236,5 +236,6 @@ how much time cal the troughtput
 and intergate the commotion interface SPI BUS and more hand waving make some assumionts get a number both input/output 
 add up all these numbers 
 that checks all the boxes
+
 ## Don't forget the seed!
 I used SW to feed it a seed to be different ervytime 
