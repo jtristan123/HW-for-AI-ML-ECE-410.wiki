@@ -219,7 +219,12 @@ for cycle in range(100):         # generate 100 random words
 print(random_words[:10])         # first 10 random values
 
 ```
-## Test FLow
+## Dont forget about SPI
+what is SPI?
+why SPI?
+## Testing fLow
+
+below is the flow diagram of all tools to test the LSFR and SPI
 ```
 You run:           make
         ↓
