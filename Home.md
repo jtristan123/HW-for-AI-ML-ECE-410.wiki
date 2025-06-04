@@ -30,7 +30,7 @@ Challenges are updated weekly
   <p>
 
 * [Challenge #5 ode solver](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%235-ODE-solver)
-* [Challenge #9 (project)](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%239--(project-GA))
+* [Challenge #9,12,29 (project)](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%239--(project-GA))
 * [Challenge #10: Identify bottlenecks using LLM!](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%2310:-Identify-bottlenecks-using-LLM!)
 * [Challenge #11 GPU acceleration forzenLake in progress](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%2311:-GPU-acceleration)
 * [Challenge #12 picking tools (project GA) done just need to upload ](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%2312-Picking-Tools-(project-GA))
