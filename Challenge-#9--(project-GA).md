@@ -1,15 +1,19 @@
 Learning goals:
-* • Understand the problem.
-* • Answer the Heilmeier questions.
-* • Analyze the algorithm, identify bottlenecks, generate data-flow graphs, profile the code, generate
-* • call graphs.
-* • Draw a high-level block diagram and/or flow chart of your algorithm (unless you can find one online).
-* • Get a first idea of what parts of your code would benefit from a HW acceleration.
-* • VIBE CODE - work with LLM and use LLM to cut down project time
+*  Understand the problem.
+*  Answer the Heilmeier questions.
+*  Analyze the algorithm, identify bottlenecks, generate data-flow graphs, profile the code, generate
+*  call graphs.
+*  Draw a high-level block diagram and/or flow chart of your algorithm (unless you can find one online).
+*  Get a first idea of what parts of your code would benefit from a HW acceleration.
+*  VIBE CODE - work with LLM and use LLM to cut down project time
 ## PROJECT INTRO
 (later)
 [Geeksforgeeks.org provided the genetic algorithms background and information](https://www.geeksforgeeks.org/genetic-algorithms/)
 ## Quick start guide
+* Installing tools
+* Setting up work-flow
+* 
+
 ## Project goal
 
 <br clear="all" />
