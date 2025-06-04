@@ -5,6 +5,7 @@ Learning goals:
 * • call graphs.
 * • Draw a high-level block diagram and/or flow chart of your algorithm (unless you can find one online).
 * • Get a first idea of what parts of your code would benefit from a HW acceleration.
+* • VIBE CODE - work with LLM and use LLM to cut down project time
 ## PROJECT INTRO
 (later)
 [Geeksforgeeks.org provided the genetic algorithms background and information](https://www.geeksforgeeks.org/genetic-algorithms/)
@@ -282,4 +283,6 @@ add up all these numbers
 that checks all the boxes
 
 ## Don't forget the seed!
-I used SW to feed it a seed to be different ervytime 
+I used SW to feed it a seed to be different ervytime
+
+### Future work
