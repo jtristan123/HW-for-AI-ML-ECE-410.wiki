@@ -44,6 +44,6 @@ Challenges are updated weekly
 * [Challenge #20 SPICE and Crossbar matrix](https://github.com/jtristan123/ECE-410-HW-for-AI-ML/wiki/Challenge-%2320-SPICE-and-Crossbar-matrix)
 * [Challenge #25 SPI interface](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%2325-SPI-interface)
 * [Challenge #26 BrainChip write-up](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%2326-BrainChip)
-* [Challenge #28 BrainChip write-up](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%2328:-Model-and-simulate-a-memristor)
+* [Challenge #28 simulate a memristor](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%2328:-Model-and-simulate-a-memristor)
   </p>
 </div>
