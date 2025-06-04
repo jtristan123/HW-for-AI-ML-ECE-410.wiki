@@ -9,6 +9,7 @@ Learning goals:
 ## PROJECT INTRO
 (later)
 [Geeksforgeeks.org provided the genetic algorithms background and information](https://www.geeksforgeeks.org/genetic-algorithms/)
+## Quick start guide
 ## Project goal
 
 <br clear="all" />
