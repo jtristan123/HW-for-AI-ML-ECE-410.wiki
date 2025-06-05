@@ -27,7 +27,7 @@ I’m new to AI/ML and hardware, but I’m eager to learn.
   />
   <p>
 
-## Weekly challenges (updated weekly)
+###  Weekly challenges
 (updated weekly)
 * [Challenge #5 ode solver](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%235-ODE-solver)
 
