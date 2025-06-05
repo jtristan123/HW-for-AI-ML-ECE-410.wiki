@@ -12,12 +12,11 @@ Hello! This wiki is intended to document everything I produce in this class.
 * Spring 25
 
 ## ABOUT ME:
-Hello! My name is Josue. 
+Hello! My name is Josue T. 
 
 I’m new to AI/ML and hardware, but I’m eager to learn.
 
 # lets get to work
-# Weekly Challenges, click to read more
 Challenges are updated weekly
 
 <div style="overflow: auto;">
