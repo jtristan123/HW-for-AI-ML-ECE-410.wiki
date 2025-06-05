@@ -16,8 +16,7 @@ Hello! My name is Josue T.
 
 I’m new to AI/ML and hardware, but I’m eager to learn.
 
-# lets get to work
-Challenges are updated weekly
+# Lets get to work
 
 <div style="overflow: auto;">
   <img 
@@ -28,7 +27,7 @@ Challenges are updated weekly
   />
   <p>
 
-## Weekly challenges
+## Weekly challenges (updated weekly)
 
 * [Challenge #5 ode solver](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%235-ODE-solver)
 
