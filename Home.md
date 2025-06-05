@@ -28,7 +28,7 @@ I’m new to AI/ML and hardware, but I’m eager to learn.
   <p>
 
 ## Weekly challenges (updated weekly)
-
+(updated weekly)
 * [Challenge #5 ode solver](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%235-ODE-solver)
 
 * [Challenge #10: Identify bottlenecks using LLM!](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%2310:-Identify-bottlenecks-using-LLM!)
