@@ -28,12 +28,13 @@ Challenges are updated weekly
     align="right"
   />
   <p>
+## Weekly challenges
 
 * [Challenge #5 ode solver](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%235-ODE-solver)
-* [Challenge #9,12,29 (project)](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%239--(project-GA))
+
 * [Challenge #10: Identify bottlenecks using LLM!](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%2310:-Identify-bottlenecks-using-LLM!)
 * [Challenge #11 GPU acceleration forzenLake in progress](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%2311:-GPU-acceleration)
-* [Challenge #12 picking tools (project GA) done just need to upload ](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%2312-Picking-Tools-(project-GA))
+
 
 * [Challenge #13 add matrixs CUDA](https://github.com/jtristan123/ECE-410-HW-for-AI-ML/wiki/Challenge-%2313:-benchmarking-different-saxpy-proble,-sizes)
 
@@ -45,5 +46,9 @@ Challenges are updated weekly
 * [Challenge #25 SPI interface](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%2325-SPI-interface)
 * [Challenge #26 BrainChip write-up](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%2326-BrainChip)
 * [Challenge #28 simulate a memristor](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%2328:-Model-and-simulate-a-memristor)
+## Challenges project related
+* [Challenge #9,12,29 (project)](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%239--(project-GA))
+* [Challenge #12 picking tools (project GA) done just need to upload ](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%2312-Picking-Tools-(project-GA))
+* [Challenge #29 hello doc (project GA) done just need to upload ](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%2312-Picking-Tools-(project-GA))
   </p>
 </div>
