@@ -12,6 +12,7 @@ Learning goals:
 <table align="right">
   <tr><td align="center">
     <img src="https://github.com/user-attachments/assets/51ef10e1-c081-405a-a747-92be5e6f142a"
+         title="Figure 1 – Output!"
          alt="Git branching workflow"><br>
     <em>Figure&nbsp;1 — GA.py Output</em>
   </td></tr>
