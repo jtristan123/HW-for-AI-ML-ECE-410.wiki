@@ -9,8 +9,27 @@ Learning goals:
 ## PROJECT INTRO
 (later)
 [Geeksforgeeks.org provided the genetic algorithms background and information](https://www.geeksforgeeks.org/genetic-algorithms/)
-Code Output:
-![2025-05-14 02-23-02_2](https://github.com/user-attachments/assets/581d0c66-6978-491d-bf41-09d759da5575)
+<div style="overflow: auto;"> 
+
+  <img src="https://github.com/user-attachments/assets/51ef10e1-c081-405a-a747-92be5e6f142a" 
+    alt="Output of GA.py code"
+    title="Figure 1 – Git branching workflow"
+    style="float: right; margin: 0 0 1em 1em;"
+    align="right"  
+  />
+  <p>
+
+* 
+* 
+* 
+* 
+  </p>
+<em style="font-size:0.9em;">Figure&nbsp;1 — Git branching workflow</em>
+</div>
+<br clear="all" />
+
+
+
 
 ## Quick start guide
 * Installing tools
@@ -18,14 +37,13 @@ Code Output:
 * 
 
 ## Project goal
-
 <br clear="all" />
 
 <div style="overflow: auto;">
   <img
     src="https://github.com/user-attachments/assets/33623d0b-769c-4052-a0ab-698c6c630956" 
     alt="Descriptive alt text" 
-    style="float: right; margin: 0 0 1em 1em;"
+    style="float: right; margin: 0 0 0 0;"
     align="right"
   />
   <p>
@@ -34,10 +52,11 @@ Code Output:
 * find where to improve
 * design chipset to improve speed
 * The image on the right show the time and HW acceleration is only worth if less than T3
-* measure and take to account all Ts (T5,T6,T7) make sure to benchmark 
+* measure and take to account all Ts (T5,T6,T7) make sure to benchmark
+ 
+![1](https://github.com/user-attachments/assets/4ba70a91-99f8-4a53-873f-fe170e6e4e88)
  </p>
 <br clear="all" />
-
 
 
 ## Tools
