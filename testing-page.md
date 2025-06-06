@@ -8,11 +8,11 @@
 </table>
 
 <p>
-Git’s typical branching strategy lets contributors work in isolation while
-the <code>main</code> branch stays deployable.  
-New features are developed in short-lived branches, merged via pull requests,
-and deleted once tested.  Release branches and hot-fix branches follow the
-same pattern, giving you a clean, linear history on <code>main</code>.
+**Git’s typical branching strategy lets contributors work in isolation while**
+**the <code>main</code> branch stays deployable.  **
+**New features are developed in short-lived branches, merged via pull requests,**
+**and deleted once tested.  Release branches and hot-fix branches follow the**
+**same pattern, giving you a clean, linear history on <code>main</code>.**
 </p>
 
 <p>
