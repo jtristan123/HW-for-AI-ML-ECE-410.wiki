@@ -9,6 +9,9 @@ Learning goals:
 ## PROJECT INTRO
 (later)
 [Geeksforgeeks.org provided the genetic algorithms background and information](https://www.geeksforgeeks.org/genetic-algorithms/)
+Code Output:
+![2025-05-14 02-23-02_2](https://github.com/user-attachments/assets/581d0c66-6978-491d-bf41-09d759da5575)
+
 ## Quick start guide
 * Installing tools
 * Setting up work-flow
