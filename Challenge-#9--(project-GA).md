@@ -212,7 +212,7 @@ Using vibe coding to build a LFSR to plug into the GA.py code so every call to r
 
 
 Tool: PyRTL
-```
+```python
 import pyrtl
 
 # 1) Define LFSR register and taps (exactly as before)
@@ -268,7 +268,7 @@ Sat May 10 23:02:46 2025    profile_after1.prof
 Offloading the random-number generation to a simple, high-throughput LFSR in a FPGA or ASIC means we no longer pay the software‐overhead of Python’s random.random() or random.choice(), and we can generate one (or several) random words every single clock cycle...hopefully
 
 16-bit LFSR in PyRTL
-```
+```python
 import pyrtl
 
 # --- 1. Define inputs/outputs & state register ---
