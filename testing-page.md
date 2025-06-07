@@ -1,3 +1,38 @@
+### Release checklist  
+- [x] Tests pass  
+- [ ] Update CHANGELOG  
+- [ ] Tag v1.4.0  
+
+
+
+<table align="right" width="35%">
+<tr><td>
+
+> 💡 **Quick tip**  
+> Stash before you switch branches to avoid “would be overwritten” errors.
+
+</td></tr></table>
+
+
+
+
+<details>
+<summary>Why do we use Git-flow?</summary>
+
+Because trunk-based makes Jim cry, that’s why.  
+(Click again to collapse)
+</details>
+
+<details>
+
+```mermaid
+flowchart TD
+    A[Feature idea] --> B{Draft PR}
+    B -->|review| C(merge)
+    C --> D[Deploy]
+```
+</details>
+
 <table align="right">
   <tr><td align="center">
     <img src="https://github.com/user-attachments/assets/51ef10e1-c081-405a-a747-92be5e6f142a"
