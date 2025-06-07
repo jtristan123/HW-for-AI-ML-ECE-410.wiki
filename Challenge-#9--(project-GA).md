@@ -10,12 +10,22 @@ _Learning goals:_
 *  Get a first idea of what parts of your code would benefit from a HW acceleration.
 *  VIBE CODE - work with LLM and use LLM to cut down project time
 
-[[_TOC_]]
-
-
 ## PROJECT INTRO
 (later)
 [Geeksforgeeks.org provided the genetic algorithms background and information](https://www.geeksforgeeks.org/genetic-algorithms/)
+
+<details>
+```mermaid
+flowchart TD
+  A[Initialize Population] --> B[Evaluate Fitness]
+  B --> C{Fitness == 0?}
+  C -- No --> D[Select Parents → Mate → Mutate]
+  D --> E[Form New Generation]
+  E --> B
+  C -- Yes --> F[Output Best Solution]
+```
+</details>
+
 <table align="right">
   <tr><td align="center">
     <img src="https://github.com/user-attachments/assets/51ef10e1-c081-405a-a747-92be5e6f142a"
