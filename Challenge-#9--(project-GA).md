@@ -83,9 +83,9 @@ the image-and-caption block.
 <table align="right">
   <tr><td align="center">
     <img src="https://github.com/user-attachments/assets/4ba70a91-99f8-4a53-873f-fe170e6e4e88"
-         title="Figure 1 – Output!"
-         alt="Git branching workflow"><br>
-    <em>Figure&nbsp;1 — GA.py Output</em>
+         title="before/after HW improvement<br>source codefest #12"
+         alt="before/after HW improvement<br>source codefest #12"><br>
+    <em>Figure&nbsp;3 — before/after HW improvement<br>source codefest #12</em>
   </td></tr>
 </table>
 
