@@ -1,7 +1,7 @@
 
 ![Genetic-Algorithm](https://github.com/user-attachments/assets/47c0c27b-7cd4-4cfc-9873-4c79cd0ab7c6)
 
-Learning goals:
+_Learning goals:_
 *  Understand the problem.
 *  Answer the Heilmeier questions.
 *  Analyze the algorithm, identify bottlenecks, generate data-flow graphs, profile the code, generate
@@ -49,7 +49,6 @@ the image-and-caption block.
 * 
 
 ## Project goal
-<br clear="all" />
 <table align="right">
   <tr><td align="center">
     <img src="https://github.com/user-attachments/assets/33623d0b-769c-4052-a0ab-698c6c630956"
