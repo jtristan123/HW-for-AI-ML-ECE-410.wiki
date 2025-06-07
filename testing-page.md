@@ -1,10 +1,17 @@
 
 
-[[_TOC_]]
+<details>
 
-
-
-
+```mermaid
+flowchart TD
+  A[Initialize Population] --> B[Evaluate Fitness]
+  B --> C{Fitness == 0?}
+  C -- No --> D[Select Parents → Mate → Mutate]
+  D --> E[Form New Generation]
+  E --> B
+  C -- Yes --> F[Output Best Solution]
+```
+</details>
 
 ### Release checklist  
 - [x] Tests pass  
@@ -33,12 +40,7 @@ Because trunk-based makes Jim cry, that’s why.
 
 <details>
 
-```mermaid
-flowchart TD
-    A[Feature idea] --> B{Draft PR}
-    B -->|review| C(merge)
-    C --> D[Deploy]
-```
+
 </details>
 
 <table align="right">
