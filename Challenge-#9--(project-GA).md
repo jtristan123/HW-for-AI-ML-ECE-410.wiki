@@ -14,7 +14,8 @@ _Learning goals:_
 (later)
 [Geeksforgeeks.org provided the genetic algorithms background and information](https://www.geeksforgeeks.org/genetic-algorithms/)
 
-<details>
+CLick here to see genetic algorithm flowchart! <details>
+
 ```mermaid
 flowchart TD
   A[Initialize Population] --> B[Evaluate Fitness]
