@@ -1,3 +1,9 @@
+
+![Genetic-Algorithm](https://github.com/user-attachments/assets/0b653b0a-331b-4140-b61a-3eb72d0afff0)
+
+
+
+
 Learning goals:
 *  Understand the problem.
 *  Answer the Heilmeier questions.
@@ -47,23 +53,46 @@ the image-and-caption block.
 
 ## Project goal
 <br clear="all" />
+<table align="right">
+  <tr><td align="center">
+    <img src="https://github.com/user-attachments/assets/33623d0b-769c-4052-a0ab-698c6c630956"
+         title="Figure 1 – Output!"
+         alt="Git branching workflow"><br>
+    <em>Figure&nbsp;1 — GA.py Output</em>
+  </td></tr>
+</table>
 
-<div style="overflow: auto;">
-  <img
-    src="https://github.com/user-attachments/assets/33623d0b-769c-4052-a0ab-698c6c630956" 
-    alt="Descriptive alt text" 
-    style="float: right; margin: 0 0 0 0;"
-    align="right"
-  />
-  <p>
+<p>
 
-**Overall project goal:**
 * find where to improve
 * design chipset to improve speed
 * The image on the right show the time and HW acceleration is only worth if less than T3
-* measure and take to account all Ts (T5,T6,T7) make sure to benchmark
+* measure and take to account all Ts (T5,T6,T7) make sure to benchmark 
+<code>main</code>.
+
+</p>
+<p>
+Because the table is using the old-school <code>align="right"</code> attribute,
+browsers treat it like a floating element: it hugs the right margin and later
+inline content flows alongside on the left.
+</p>
+
+<br clear="all">
+
+<p>
+Any content that comes after this clear-break will begin on a new line beneath
+the image-and-caption block.
+</p>
  
-![1](https://github.com/user-attachments/assets/4ba70a91-99f8-4a53-873f-fe170e6e4e88)
+<table align="right">
+  <tr><td align="center">
+    <img src="https://github.com/user-attachments/assets/4ba70a91-99f8-4a53-873f-fe170e6e4e88"
+         title="Figure 1 – Output!"
+         alt="Git branching workflow"><br>
+    <em>Figure&nbsp;1 — GA.py Output</em>
+  </td></tr>
+</table>
+
  </p>
 <br clear="all" />
 
