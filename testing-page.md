@@ -1,4 +1,54 @@
+```mermaid
+sequenceDiagram
+  participant GA_Python as GA Software (Python)
+  participant LFSR_HW as LFSR (Verilog)
+  participant Cocotb as cocotb Testbench
+  participant VerilogSim as Icarus/Verilator
+  participant SPI as SPI Bus
 
+  GA_Python->>LFSR_HW: Request random (conceptual)
+  note right of GA_Python: Swaps random.random() for hw_rand()
+
+  GA_Python->>Cocotb: Send test harness (Python)
+  Cocotb->>VerilogSim: Compile & run lfsr16.v
+  VerilogSim->>LFSR_HW: Simulate LFSR logic
+  LFSR_HW-->>VerilogSim: Output rnd_out bits
+
+  VerilogSim-->>Cocotb: Return waveform results
+  Cocotb-->>GA_Python: Validate correctness
+
+  GA_Python->>SPI: (Future) Read rnd_out via SPI
+  SPI-->>GA_Python: Random 16-bit word (hardware output)
+```
+
+```mermaid
+sequenceDiagram
+  participant User
+  participant GA
+  participant LFSR
+
+  User->>GA: Run generation
+  GA->>LFSR: Request random number
+  LFSR-->>GA: Return 16-bit value
+```
+
+```diff 
+- random.random() 
++ hw_rand() / 65536.0 
+```
+
+
+- random.random()
++ hw_rand() / 65536.0
+
+
+```mermaid
+gantt
+  title Project Timeline
+  section Simulation
+    Setup      :a1, 2024-06-01, 3d
+    Testing    :a2, after a1, 2d
+```
 
 <details>
 
