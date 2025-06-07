@@ -1,4 +1,5 @@
-![Genetic-Algorithm](https://github.com/user-attachments/assets/40ff0b05-0618-4697-b3cd-5ba11a6aaf8b)
+
+![Genetic-Algorithm](https://github.com/user-attachments/assets/47c0c27b-7cd4-4cfc-9873-4c79cd0ab7c6)
 
 Learning goals:
 *  Understand the problem.
