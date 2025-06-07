@@ -41,17 +41,19 @@ the image-and-caption block.
 </table>
 
 <p>
-Git’s typical branching strategy lets contributors work in isolation while
-the <code>main</code> branch stays deployable.  
-New features are developed in short-lived branches, merged via pull requests,
-and deleted once tested.  Release branches and hot-fix branches follow the
-same pattern, giving you a clean, linear history on <code>main</code>.
+
+* find where to improve
+* design chipset to improve speed
+* The image on the right show the time and HW acceleration is only worth if less than T3
+* measure and take to account all Ts (T5,T6,T7) make sure to benchmark 
+<code>main</code>.
+
 </p>
 
 <p>
 Because the table is using the old-school <code>align="right"</code> attribute,
 browsers treat it like a floating element: it hugs the right margin and later
-inline content flows alongside on the left. :contentReference[oaicite:0]{index=0}
+inline content flows alongside on the left.
 </p>
 
 <br clear="all">
