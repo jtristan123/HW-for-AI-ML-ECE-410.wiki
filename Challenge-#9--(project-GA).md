@@ -54,7 +54,7 @@ the image-and-caption block.
     <img src="https://github.com/user-attachments/assets/33623d0b-769c-4052-a0ab-698c6c630956"
          title="Figure 2 – Shows Sw and HW acceleration"
          alt="software with HW acceleration"><br>
-    <em>Figure&nbsp;1 — Figure 2 – Shows HW acceleration is only worth if T3 > T5 + T7 + T6</em>
+    <em>Figure&nbsp;1 — Figure 2 – Shows HW acceleration is only <br> worth if T3 > T5 + T7 + T6</em>
   </td></tr>
 </table>
 
