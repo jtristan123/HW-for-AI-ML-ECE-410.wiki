@@ -207,8 +207,6 @@ _below is the output _cProfile of the GA code by Geeksforgeeks__
 * Taking a closer look at the mate function we can see random.random being called more than a few times and the append function
 * how many times randoms is called and how long it take all and each? find T3
   
-![1](https://github.com/user-attachments/assets/4ba70a91-99f8-4a53-873f-fe170e6e4e88)
-
 </p>
 </div>
 <br clear="all" />
