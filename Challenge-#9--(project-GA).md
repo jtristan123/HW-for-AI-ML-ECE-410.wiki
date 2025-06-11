@@ -96,7 +96,7 @@ the image-and-caption block.
 - [ ]  future
 </details>
 
-## Quick start guide
+## Before you start... guide
 * Installing tools
 * Setting up work-flow
 * 
