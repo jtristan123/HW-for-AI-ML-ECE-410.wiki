@@ -11,6 +11,10 @@ _Learning goals:_
 *  VIBE CODE - work with LLM and use LLM to cut down project time
 
 ### Project objectives
+
+<details>
+  <summary>📂 Project Objectives&nbsp;—&nbsp;click to expand</summary>
+
 &nbsp; :white_check_mark: Algorithm overview  
 - [ ]  Profile/benchmark raw algorithm 
 - [ ]  where to improve
@@ -20,7 +24,9 @@ _Learning goals:_
 - [ ]  Hook it all together
 - [ ]  reprofile
 - [ ]  results
-- [ ]  future  
+- [ ]  future
+</details>
+
 ## PROJECT INTRO
 (later)
 [Geeksforgeeks.org provided the genetic algorithms background and information](https://www.geeksforgeeks.org/genetic-algorithms/)
