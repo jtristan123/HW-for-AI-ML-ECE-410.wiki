@@ -150,7 +150,7 @@ the image-and-caption block.
  </p>
 <br clear="all" />
 
-##Profile/benchmark raw algorithm
+## Profile/benchmark raw algorithm
 #### Finding where to improve
 
 _below is the output _cProfile of the GA code by Geeksforgeeks__
