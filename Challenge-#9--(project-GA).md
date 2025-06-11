@@ -31,6 +31,8 @@ _Learning goals:_
 
 
 ## Algorithm overview/background
+#### The code
+(here i talk about the code)
 
 (later)
 [Geeksforgeeks.org provided the genetic algorithms background and information](https://www.geeksforgeeks.org/genetic-algorithms/)
@@ -99,7 +101,10 @@ the image-and-caption block.
 ## Before you start... guide
 * Installing tools
 * Setting up work-flow
-* 
+#### Tools used:
+* benchmark with **cProfile**, snakeviz plot data
+* Prototype in **PyRTL/MyHDL** for quick functional verification
+* Synthesize with **OpenLane** (ASIC) or vendor tools (FPGA)
 
 ## Project goal
 <table align="right">
@@ -145,15 +150,8 @@ the image-and-caption block.
  </p>
 <br clear="all" />
 
-
-## Tools
-* benchmark with **cProfile**, snakeviz plot data
-* Prototype in **PyRTL/MyHDL** for quick functional verification
-* Synthesize with **OpenLane** (ASIC) or vendor tools (FPGA)
-## The code
-(here i talk about the code)
-
-## Finding where to improve
+##Profile/benchmark raw algorithm
+#### Finding where to improve
 
 _below is the output _cProfile of the GA code by Geeksforgeeks__
 ```         1110093 function calls (1110065 primitive calls) in 0.398 seconds
