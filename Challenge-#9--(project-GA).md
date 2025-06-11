@@ -21,7 +21,7 @@ _Learning goals:_
 - [ ]  [Hw accelerator](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%239--(project-GA)#hw-accelerator)
 - [ ]  Verilog stuff (HDL) / waveforms 
 - [ ]  [Data transfers/communication](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%239--(project-GA)#data-transferscommunication)
-- [ ]  Hook it all together
+- [ ]  [Hook it all together](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%239--(project-GA)#hook-it-all-together)
 - [ ]  reprofile
 - [ ]  results
 - [ ]  future
