@@ -37,7 +37,17 @@ _Learning goals:_
 (later)
 [Geeksforgeeks.org provided the genetic algorithms background and information](https://www.geeksforgeeks.org/genetic-algorithms/)
 
-**Click details to see flowchart!**
+<table align="right">
+  <tr><td align="center">
+    <img src= "https://github.com/user-attachments/assets/2bc39d5f-4c41-4c50-b7c7-a30c533da85f"
+         title="Figure 1 – GA making a child!"
+         alt="GA mating"><br>
+    <em>Figure&nbsp;1 — GA flowchart</em>
+  </td></tr>
+</table>
+<br clear="all">
+
+
 <details>
 
 ```mermaid
