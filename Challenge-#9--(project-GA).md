@@ -15,7 +15,7 @@ _Learning goals:_
 <details>
   <summary>📂 Project Objectives&nbsp;—&nbsp;click to expand</summary>
 
-&nbsp; :white_check_mark: Algorithm overview  
+- [ ] Algorithm overview  
 - [ ]  Profile/benchmark raw algorithm 
 - [ ]  where to improve
 - [ ]  Hw accelerator
@@ -75,6 +75,20 @@ Any content that comes after this clear-break will begin on a new line beneath
 the image-and-caption block.
 </p>
 
+<details>
+  <summary>📂 Project Objectives&nbsp;—&nbsp;click to expand</summary>
+
+&nbsp; :white_check_mark: Algorithm overview  
+- [ ]  Profile/benchmark raw algorithm 
+- [ ]  where to improve
+- [ ]  Hw accelerator
+- [ ]  Verilog stuff (HDL) / waveforms 
+- [ ]  SPI commutions input/output
+- [ ]  Hook it all together
+- [ ]  reprofile
+- [ ]  results
+- [ ]  future
+</details>
 
 ## Quick start guide
 * Installing tools
