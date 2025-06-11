@@ -20,7 +20,7 @@ _Learning goals:_
 - [ ]  where to improve
 - [ ]  [Hw accelerator](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%239--(project-GA)#hw-accelerator)
 - [ ]  Verilog stuff (HDL) / waveforms 
-- [ ]  SPI commutions input/output
+- [ ]  Data transfers/communication
 - [ ]  Hook it all together
 - [ ]  reprofile
 - [ ]  results
@@ -333,7 +333,9 @@ for cycle in range(100):         # generate 100 random words
 print(random_words[:10])         # first 10 random values
 
 ```
-## Dont forget about SPI
+## Data transfers/communication
+
+#### Dont forget about SPI
 what is SPI?
 why SPI?
 ## Testing fLow
