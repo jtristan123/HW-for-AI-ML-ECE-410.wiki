@@ -30,7 +30,7 @@ _Learning goals:_
 ***
 
 
-## Algorithm overview
+## Algorithm overview/background
 
 (later)
 [Geeksforgeeks.org provided the genetic algorithms background and information](https://www.geeksforgeeks.org/genetic-algorithms/)
