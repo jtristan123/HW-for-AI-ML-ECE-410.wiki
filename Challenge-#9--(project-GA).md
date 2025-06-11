@@ -192,7 +192,8 @@ _below is the output _cProfile of the GA code by Geeksforgeeks__
 </div>
 <br clear="all" />
 
-## Where should I consider HW acceleration?
+## Hw accelerator
+#### Where should I consider HW acceleration?
 To answer this, we need to identify which part of the mate function is consuming the most time.
 
 * Mating (crossover & mutation): Could benefit greatly from specialized hardware, potentially parallelizing crossover computations and random operations.
