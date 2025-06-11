@@ -15,7 +15,7 @@ _Learning goals:_
 <details>
   <summary>📂 Project Objectives&nbsp;—&nbsp;click to expand</summary>
 
-- [ ] Algorithm overview  
+- [ ] [Algorithm overview](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%239--(project-GA)#algorithm-overviewbackground)  
 - [ ]  Profile/benchmark raw algorithm 
 - [ ]  where to improve
 - [ ]  Hw accelerator
