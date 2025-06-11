@@ -400,6 +400,9 @@ LFSR Output  test_spi4.py[4]: 01100100
 ```
 above shows co-simute of SW and HW LSFR sending to python five PRNG
 
+#### Don't forget the seed!
+I used SW to feed the LSFR a random seed to be less pseudo-random
+
 ***
 ## Results 
 here goes all the results 
@@ -423,8 +426,7 @@ and intergate the commotion interface SPI BUS and more hand waving make some ass
 add up all these numbers 
 that checks all the boxes
 
-## Don't forget the seed!
-I used SW to feed it a seed to be different ervytime
+
 
 ### Future work
 The mate function High-Level Block Diagram (Draw by Chatgpt)
