@@ -178,7 +178,13 @@ the image-and-caption block.
 _below is the output _cProfile of the GA code by Geeksforgeeks__
 
 <table align="center" border="1" cellspacing="0" cellpadding="6">
+</td></tr> 
+   
+<td align="center"><em>Figure&nbsp;3 — cProfile output</em> 
+</td>
+
 <tr><td>
+
 
 ```         1110093 function calls (1110065 primitive calls) in 0.398 seconds
 
@@ -198,12 +204,10 @@ _below is the output _cProfile of the GA code by Geeksforgeeks__
     15130    0.005    0.000    0.025    0.000 GA.py:20(__init__)
 ```
 
-
-</td></tr> 
-   <tr><td align="center"><em>Figure&nbsp;3 — cProfile output</em> 
 </table>
 
-<em>Figure&nbsp;3 — before/after HW improvement<br>source codefest #12</em>
+
+<td align="center"><em>Figure&nbsp;3 — before/after HW improvement source codefest #12</em>
 
 <div style="overflow: auto;">
   <img
