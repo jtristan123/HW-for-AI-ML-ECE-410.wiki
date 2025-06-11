@@ -58,6 +58,7 @@ same pattern, giving you a clean, linear history on <code>main</code>.
 
 
 <details>
+  <summary> interactive GA flowchart&nbsp;—&nbsp;click to expand</summary>
 
 ```mermaid
 flowchart TD
