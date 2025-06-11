@@ -206,17 +206,16 @@ _below is the output _cProfile of the GA code by Geeksforgeeks__
 
 </table>
 
+<table align="right">
+  <tr><td align="center">
+    <img src="https://github.com/user-attachments/assets/205b2b8f-18c4-4e62-9096-9f45b89420aa"
+         title="the mating function where random is called"
+         alt="the mating function where random is called"><br>
+    <em>Figure&nbsp;3 — the mating function where random is called</em>
+  </td></tr>
+</table>
 
-<td align="center"><em>Figure&nbsp;3 — before/after HW improvement source codefest #12</em>
-
-<div style="overflow: auto;">
-  <img
-    src="https://github.com/user-attachments/assets/205b2b8f-18c4-4e62-9096-9f45b89420aa" 
-    alt="Descriptive alt text" 
-    style="float: right; margin: 0 0 1em 1em;"
-    align="right"
-  />
-  <p>
+<p>
 
 * Most of the time is cumulatived at the mate function
 * The profile clearly shows the mate method and its associated random number calls (random.choice, random.random) are the primary candidates for hardware acceleration
