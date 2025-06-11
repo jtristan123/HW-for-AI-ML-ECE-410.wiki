@@ -226,7 +226,10 @@ Parent2 → │ Register│─────▶│     Unit      │────�
 I guess I shounld run a test to see what kind of arithmetic instructions
 py_compile and dis and count how many of each instruction
 
-# Gameplan
+
+#### WHY A LFSR?
+Offloading the random-number generation to a simple, high-throughput LFSR in a FPGA or ASIC means we no longer pay the software‐overhead of Python’s random.random() or random.choice(), and we can generate one (or several) random words every single clock cycle...hopefully
+
 plan A: How can we accelerate an algorithm?
 <div style="overflow: auto;">
   <img
@@ -300,8 +303,7 @@ Sat May 10 23:02:46 2025    profile_after1.prof
 ```
 ![viz2](https://github.com/user-attachments/assets/e9805cf5-af18-4902-8fcb-02497be8aeb5)
 
-## WHY A LFSR?
-Offloading the random-number generation to a simple, high-throughput LFSR in a FPGA or ASIC means we no longer pay the software‐overhead of Python’s random.random() or random.choice(), and we can generate one (or several) random words every single clock cycle...hopefully
+#### LFSR code using PyRTL
 
 16-bit LFSR in PyRTL
 ```python
