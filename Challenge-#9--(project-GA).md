@@ -385,6 +385,9 @@ LFSR Output  test_spi4.py[4]: 01100100
 above shows co-simute of SW and HW LSFR sending to python five PRNG
 
 ***
+## Results 
+here goes all the results 
+adding all the T and compare and proof of concept and the project goals are feasible 
 
 class notes: and questions to answer on the project:
 ### What does LSFR do?
