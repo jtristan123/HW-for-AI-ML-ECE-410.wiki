@@ -18,7 +18,7 @@ _Learning goals:_
 - [ ] [Algorithm overview](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%239--(project-GA)#algorithm-overviewbackground)  
 - [ ]  [Profile/benchmark raw algorithm](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%239--(project-GA)#profilebenchmark-raw-algorithm) 
 - [ ]  where to improve
-- [ ]  Hw accelerator
+- [ ]  [Hw accelerator](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%239--(project-GA)#hw-accelerator)
 - [ ]  Verilog stuff (HDL) / waveforms 
 - [ ]  SPI commutions input/output
 - [ ]  Hook it all together
@@ -89,7 +89,7 @@ the image-and-caption block.
 &nbsp; :white_check_mark: [Algorithm overview](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%239--(project-GA)#algorithm-overviewbackground)  
 - [ ]  [Profile/benchmark raw algorithm](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%239--(project-GA)#profilebenchmark-raw-algorithm) 
 - [ ]  where to improve
-- [ ]  Hw accelerator
+- [ ]  [Hw accelerator](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%239--(project-GA)#hw-accelerator)
 - [ ]  Verilog stuff (HDL) / waveforms 
 - [ ]  SPI commutions input/output
 - [ ]  Hook it all together
