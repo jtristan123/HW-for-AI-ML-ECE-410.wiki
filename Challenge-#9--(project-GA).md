@@ -58,10 +58,10 @@ same pattern, giving you a clean, linear history on <code>main</code>.
 
 
 <details>
-  <summary> interactive GA flowchart&nbsp;—&nbsp;click to expand</summary>
+  <summary>🤖 Interactive GA flowchart&nbsp;—&nbsp;click to expand</summary>
 
 ```mermaid
-flowchart TD
+flowchart LR
   A[Initialize Population] --> B[Evaluate Fitness]
   B --> C{Fitness == 0?}
   C -- No --> D[Select Parents → Mate → Mutate]
