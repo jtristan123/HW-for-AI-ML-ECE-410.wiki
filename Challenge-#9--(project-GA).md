@@ -225,25 +225,7 @@ To answer this, we need to identify which part of the mate function is consuming
 Using snkaeviz to get an interactive visualization of the profiler
 ![snakeviz](https://github.com/user-attachments/assets/54e48b2f-c4d1-44cc-99b1-93b4a4cedaa0)
 ### Next what kind HW accelerator?
-The mate function High-Level Block Diagram (Draw by Chatgpt)
-this is the block diagram of the mate algorithm and how it generates a new child
-```       
-          ┌─────────┐      ┌───────────────┐      ┌───────────┐
-Parent1 → │ Register│─────▶│               │─────▶│           │
-          └─────────┘      │               │       │           │
-                           │   Gene-by-Gene│       │           │
-          ┌─────────┐      │   Processing  │       │ Child Reg │
-Parent2 → │ Register│─────▶│     Unit      │─────▶│           │
-          └─────────┘      │               │       └───────────┘
-                           │               │
-                           └───────────────┘
-                                    ▲
-                                    │
-                              ┌──────────┐
-                              │  RNG     │
-                              └──────────┘
 
-```
 I guess I shounld run a test to see what kind of arithmetic instructions
 py_compile and dis and count how many of each instruction
 
@@ -252,24 +234,24 @@ py_compile and dis and count how many of each instruction
 Offloading the random-number generation to a simple, high-throughput LFSR in a FPGA or ASIC means we no longer pay the software‐overhead of Python’s random.random() or random.choice(), and we can generate one (or several) random words every single clock cycle...hopefully
 
 plan A: How can we accelerate an algorithm?
-<div style="overflow: auto;">
-  <img
-    src="https://github.com/user-attachments/assets/21af2196-158f-4c1d-9634-267006083b47" 
-    alt="Descriptive alt text" 
-    style="float: right; margin: 0 0 1em 1em;"
-    align="right"
-  />
-  <p>
 
+<table align="right">
+  <tr><td align="center">
+    <img src= "https://github.com/user-attachments/assets/21af2196-158f-4c1d-9634-267006083b47"
+         title="Figure 1 – GA making a child!"
+         alt="GA mating"><br>
+    <em>Figure&nbsp;1 — GA flowchart</em>
+  </td></tr>
+</table>
+
+<p>
 Instead of using the random libary, we can replace it with a LSFR to generate the numbers
 Using vibe coding to build a LFSR to plug into the GA.py code so every call to random,random() is driven by the LFSR from PyRTL
   
 ![1](https://github.com/user-attachments/assets/4ba70a91-99f8-4a53-873f-fe170e6e4e88)
-
 </p>
-</div>
-<br clear="all" />
 
+<br clear="all">
 
 Tool: PyRTL
 ```python
@@ -426,3 +408,22 @@ that checks all the boxes
 I used SW to feed it a seed to be different ervytime
 
 ### Future work
+The mate function High-Level Block Diagram (Draw by Chatgpt)
+this is the block diagram of the mate algorithm and how it generates a new child
+```       
+          ┌─────────┐      ┌───────────────┐      ┌───────────┐
+Parent1 → │ Register│─────▶│               │─────▶│           │
+          └─────────┘      │               │       │           │
+                           │   Gene-by-Gene│       │           │
+          ┌─────────┐      │   Processing  │       │ Child Reg │
+Parent2 → │ Register│─────▶│     Unit      │─────▶│           │
+          └─────────┘      │               │       └───────────┘
+                           │               │
+                           └───────────────┘
+                                    ▲
+                                    │
+                              ┌──────────┐
+                              │  RNG     │
+                              └──────────┘
+
+```
