@@ -84,7 +84,7 @@ the image-and-caption block.
 <details>
   <summary>📂 Project Objectives&nbsp;—&nbsp;click to expand</summary>
 
-&nbsp; :white_check_mark: Algorithm overview  
+&nbsp; :white_check_mark: [Algorithm overview](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%239--(project-GA)#algorithm-overviewbackground)  
 - [ ]  Profile/benchmark raw algorithm 
 - [ ]  where to improve
 - [ ]  Hw accelerator
