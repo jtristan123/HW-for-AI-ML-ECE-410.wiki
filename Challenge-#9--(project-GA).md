@@ -10,6 +10,17 @@ _Learning goals:_
 *  Get a first idea of what parts of your code would benefit from a HW acceleration.
 *  VIBE CODE - work with LLM and use LLM to cut down project time
 
+### Project objectives
+&nbsp; :white_check_mark: Algorithm overview  
+- [ ]  Profile/benchmark raw algorithm 
+- [ ]  where to improve
+- [ ]  Hw accelerator
+- [ ]  Verilog stuff (HDL) / waveforms 
+- [ ]  SPI commutions input/output
+- [ ]  Hook it all together
+- [ ]  reprofile
+- [ ]  results
+- [ ]  future  
 ## PROJECT INTRO
 (later)
 [Geeksforgeeks.org provided the genetic algorithms background and information](https://www.geeksforgeeks.org/genetic-algorithms/)
