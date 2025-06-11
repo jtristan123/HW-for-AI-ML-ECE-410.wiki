@@ -176,6 +176,10 @@ the image-and-caption block.
 #### Finding where to improve
 
 _below is the output _cProfile of the GA code by Geeksforgeeks__
+
+<table align="center" border="1" cellspacing="0" cellpadding="6">
+<tr><td>
+
 ```         1110093 function calls (1110065 primitive calls) in 0.398 seconds
 
    Ordered by: cumulative time
@@ -193,6 +197,13 @@ _below is the output _cProfile of the GA code by Geeksforgeeks__
    300600    0.033    0.000    0.033    0.000 {method 'random' of '_random.Random' objects}
     15130    0.005    0.000    0.025    0.000 GA.py:20(__init__)
 ```
+
+
+</td></tr> 
+   <tr><td align="center"><em>Figure&nbsp;3 — cProfile output</em> 
+</table>
+
+<em>Figure&nbsp;3 — before/after HW improvement<br>source codefest #12</em>
 
 <div style="overflow: auto;">
   <img
