@@ -353,6 +353,9 @@ for cycle in range(100):         # generate 100 random words
 print(random_words[:10])         # first 10 random values
 
 ```
+#### verification
+
+
 ## Data transfers/communication
 
 #### Dont forget about SPI
