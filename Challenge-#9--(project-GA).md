@@ -1,6 +1,6 @@
 
 ![Genetic-Algorithm](https://github.com/user-attachments/assets/47c0c27b-7cd4-4cfc-9873-4c79cd0ab7c6)
-
+## PROJECT INTRO
 _Learning goals:_
 *  Understand the problem.
 *  Answer the Heilmeier questions.
@@ -27,7 +27,11 @@ _Learning goals:_
 - [ ]  future
 </details>
 
-## PROJECT INTRO
+***
+
+
+## Algorithm overview
+
 (later)
 [Geeksforgeeks.org provided the genetic algorithms background and information](https://www.geeksforgeeks.org/genetic-algorithms/)
 
@@ -74,6 +78,8 @@ inline content flows alongside on the left.
 Any content that comes after this clear-break will begin on a new line beneath
 the image-and-caption block.
 </p>
+
+***
 
 <details>
   <summary>📂 Project Objectives&nbsp;—&nbsp;click to expand</summary>
