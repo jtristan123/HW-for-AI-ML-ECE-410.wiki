@@ -411,6 +411,7 @@ above shows co-simute of SW and HW LSFR sending to python five PRNG
 I used SW to feed the LSFR a random seed to be less pseudo-random
 
 ***
+
 ## Results 
 here goes all the results 
 adding all the T and compare and proof of concept and the project goals are feasible 
