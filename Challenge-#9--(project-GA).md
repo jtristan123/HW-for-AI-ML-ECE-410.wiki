@@ -354,20 +354,14 @@ print(random_words[:10])         # first 10 random values
 
 ```
 #### verification
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
+
 Component | Status
 -- | --
-✅ Verilog LFSR | Working & seeded by Python
-✅ SPI Interface | Proper bit-level transfer
-✅ Cocotb Testbench | Clean pass, prints internal states
-✅ GA.py Integration | Uses HW RNG for mating only
-✅ Variable Results | Confirmed randomized behavior across runs
-
-</body></html><!--EndFragment-->
-</body>
-</html>
+✅ Verilog LFSR | Working & seeded by Python<br>
+✅ SPI Interface | Proper bit-level transfer<br>
+✅ Cocotb Testbench | Clean pass, prints internal states<br>
+✅ GA.py Integration | Uses HW RNG for mating only<br>
+✅ Variable Results | Confirmed randomized behavior across runs<br>
 
 ## Data transfers/communication
 
