@@ -486,6 +486,9 @@ I used SW to feed the LSFR a random seed to be less pseudo-random
 here goes all the results 
 adding all the T and compare and proof of concept and the project goals are feasible 
 
+## OPENLANE 
+i never used openlan or what it does so i heervy  realed on Chatgpt to walk me step by step
+
 class notes: and questions to answer on the project:
 ### What does LSFR do?
 ### how will I built that chip?
