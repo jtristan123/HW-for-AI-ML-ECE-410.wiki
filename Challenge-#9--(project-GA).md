@@ -123,6 +123,8 @@ the image-and-caption block.
 ## Before you start... guide
 * Installing tools
 * Setting up work-flow
+* If you want access to the code used to simulate the project: (latest version)
+ 
 #### Tools used:
 * benchmark with **cProfile**, snakeviz plot data
 * Prototype in **PyRTL/MyHDL** for quick functional verification
