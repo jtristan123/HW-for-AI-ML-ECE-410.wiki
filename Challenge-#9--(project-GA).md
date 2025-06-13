@@ -120,7 +120,7 @@ the image-and-caption block.
 - [ ]  future
 </details>
 
-## Before you start... guide
+## ⏸️  Before you start... guide
 * Installing tools
 * Setting up work-flow
 * If you want access to the code used to simulate the project: (latest version)
