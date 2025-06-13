@@ -126,6 +126,8 @@ the image-and-caption block.
 #### Tools used:
 * benchmark with **cProfile**, snakeviz plot data
 * Prototype in **PyRTL/MyHDL** for quick functional verification
+* cocotb for the co-simulation
+* Icarus Verilog simluate Verilog 
 * Synthesize with **OpenLane** (ASIC) or vendor tools (FPGA)
 
 ## Project goal
