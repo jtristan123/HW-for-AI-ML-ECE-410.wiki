@@ -34,7 +34,7 @@ _Learning goals:_
 #### The code
 (here i talk about the code)
 
-(later)
+Genetic Algorithms are a type of evolutionary algorithm inspired by the process of natural selection. They are commonly used to solve optimization and search problems<br>
 [Geeksforgeeks.org provided the genetic algorithms background and information](https://www.geeksforgeeks.org/genetic-algorithms/)
 
 <table align="right">
@@ -47,11 +47,13 @@ _Learning goals:_
 </table>
 
 <p>
-Git’s typical branching strategy lets contributors work in isolation while
-the <code>main</code> branch stays deployable.  
-New features are developed in short-lived branches, merged via pull requests,
-and deleted once tested.  Release branches and hot-fix branches follow the
-same pattern, giving you a clean, linear history on <code>main</code>.
+
+#### GAs work by mimicking biological evolution:
+
+* A population of possible solutions (chromosomes) is generated.
+* Each solution is evaluated using a fitness function.
+* The fittest individuals are selected to reproduce through processes like crossover (recombination) and mutation.
+* Over successive generations, the population evolves toward better solutions.
 </p>
 
 <br clear="all">
@@ -83,11 +85,10 @@ flowchart LR
 </table>
 
 <p>
-Git’s typical branching strategy lets contributors work in isolation while
-the <code>main</code> branch stays deployable.  
-New features are developed in short-lived branches, merged via pull requests,
-and deleted once tested.  Release branches and hot-fix branches follow the
-same pattern, giving you a clean, linear history on <code>main</code>.
+
+On the right is the output from the base Genetic Algorithm code, showing the child with the highest fitness score.<br>
+Each generation, through mating and selection, gets closer and closer to the target solution.
+
 </p>
 
 <p>
