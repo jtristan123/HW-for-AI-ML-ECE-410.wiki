@@ -494,6 +494,8 @@ i never used openlan or what it does so i heervy  realed on Chatgpt to walk me s
 
 ![spidrawing](https://github.com/user-attachments/assets/5f631954-4d5d-4343-b744-fab0e8541c36)
 
+![Klayout of spi](https://github.com/user-attachments/assets/1ea5e0c8-108e-480d-9ea5-74db99f6359e)
+
 
 
 class notes: and questions to answer on the project:
