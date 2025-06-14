@@ -489,6 +489,15 @@ adding all the T and compare and proof of concept and the project goals are feas
 ## OPENLANE 
 i never used openlan or what it does so i heervy  realed on Chatgpt to walk me step by step
 
+![yosys lfsr](https://github.com/user-attachments/assets/127da52f-d1cb-4f62-8226-3077820e2e02)
+
+
+![spidrawing](https://github.com/user-attachments/assets/5f631954-4d5d-4343-b744-fab0e8541c36)
+
+
+
+
+
 class notes: and questions to answer on the project:
 ### What does LSFR do?
 ### how will I built that chip?
