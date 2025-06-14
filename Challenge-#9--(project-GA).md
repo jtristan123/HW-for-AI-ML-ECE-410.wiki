@@ -496,8 +496,6 @@ i never used openlan or what it does so i heervy  realed on Chatgpt to walk me s
 
 
 
-
-
 class notes: and questions to answer on the project:
 ### What does LSFR do?
 ### how will I built that chip?
