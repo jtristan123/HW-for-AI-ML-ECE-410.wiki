@@ -165,8 +165,8 @@ inline content flows alongside on the left.
 <br clear="all">
 
 <p>
-Any content that comes after this clear-break will begin on a new line beneath
-the image-and-caption block.
+the picture is a better, provide by our weekly codefest shows a better reperatioin of what I'm trying to accpoish
+the timeline on the left is all 100% software with no hw accelerator and the on the right with hw accelerate taking into account the transfer time cost to and from it should take shorter. 
 </p>
  
 <table align="right">
