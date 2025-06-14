@@ -100,8 +100,7 @@ inline content flows alongside on the left.
 <br clear="all">
 
 <p>
-Any content that comes after this clear-break will begin on a new line beneath
-the image-and-caption block.
+#### Now that we know bit about the code, lets try to improve it using hardware!
 </p>
 
 ***
@@ -145,11 +144,16 @@ the image-and-caption block.
 
 <p>
 
-* find where to improve
-* design chipset to improve speed
-* The image on the right show the time and HW acceleration is only worth if less than T3
-* measure and take to account all Ts (T5,T6,T7) make sure to benchmark 
-<code>main</code>.
+* Find Slow Parts -
+Identify which parts of the Genetic Algorithm take the most time.
+* Use Hardware for Speed -
+Add a hardware-based random number generator (LFSR) using SPI to speed up selection.
+* Mix Hardware and Software -
+Only use hardware for selection randomness — keep mutation and crossover in software.
+* Measure Total Time (T5, T6, T7) -
+Benchmark the full system, including how long hardware takes to send and process data.
+* Check If Hardware Is Worth It -
+Compare total times. Hardware is only worth using if it's faster than the software-only version (T3).
 
 </p>
 <p>
@@ -179,6 +183,8 @@ the image-and-caption block.
 
 ## Profile/benchmark raw algorithm
 #### Finding where to improve
+
+Before making any improvements, we first needed to identify potential bottlenecks. To do this, I ran a performance profile on the Genetic Algorithm code. The benchmark results below were generated using cProfile and analyzed with help from ChatGPT.
 
 _below is the output _cProfile of the GA code by Geeksforgeeks__
 
@@ -242,16 +248,14 @@ To answer this, we need to identify which part of the mate function is consuming
 
 Using snkaeviz to get an interactive visualization of the profiler
 ![snakeviz](https://github.com/user-attachments/assets/54e48b2f-c4d1-44cc-99b1-93b4a4cedaa0)
-### Next what kind HW accelerator?
+<br>
 
-I guess I shounld run a test to see what kind of arithmetic instructions
-py_compile and dis and count how many of each instruction
+After reviewing similar projects and existing models, I concluded that using a chipset with an LFSR (Linear Feedback Shift Register) would be the best way to improve performance in random number–dependent programs. LFSRs are known for generating random-like numbers very quickly in hardware.
 
+The plan is to offload the parent selection step to hardware using this LFSR-based approach, and measure whether it leads to a noticeable speedup.
 
-#### WHY A LFSR?
+#### WHY LFSR?
 Offloading the random-number generation to a simple, high-throughput LFSR in a FPGA or ASIC means we no longer pay the software‐overhead of Python’s random.random() or random.choice(), and we can generate one (or several) random words every single clock cycle...hopefully
-
-plan A: How can we accelerate an algorithm?
 
 <table align="right">
   <tr><td align="center">
