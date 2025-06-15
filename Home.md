@@ -45,7 +45,7 @@ I’m new to AI/ML and hardware, but I’m eager to learn.
 * [Challenge #25 SPI interface](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%2325-SPI-interface)
 * [Challenge #26 BrainChip write-up](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%2326-BrainChip)
 * [Challenge #28 simulate a memristor](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%2328:-Model-and-simulate-a-memristor)
-## Project related challenges
+## Project GA related challenges
 * [Challenge #9,12,29 (project)](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%239--(project-GA))
 * [Challenge #12 picking tools (project GA) done just need to upload ](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%2312-Picking-Tools-(project-GA))
 * [Challenge #29 hello doc (project GA) done just need to upload ](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%2312-Picking-Tools-(project-GA))
