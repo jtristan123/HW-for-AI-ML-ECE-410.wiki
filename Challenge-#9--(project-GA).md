@@ -32,7 +32,7 @@ _Learning goals:_
 
 ## Algorithm overview/background
 #### The code
-(here i talk about the code)
+_(here i talk about the code)_
 
 Genetic Algorithms are a type of evolutionary algorithm inspired by the process of natural selection. They are commonly used to solve optimization and search problems<br>
 [Geeksforgeeks.org provided the genetic algorithms background and information](https://www.geeksforgeeks.org/genetic-algorithms/)
@@ -92,9 +92,9 @@ Each generation, through mating and selection, gets closer and closer to the tar
 </p>
 
 <p>
-Because the table is using the old-school <code>align="right"</code> attribute,
-browsers treat it like a floating element: it hugs the right margin and later
-inline content flows alongside on the left. 
+_Because the table is using the old-school <code>align="right"</code> attribute,_
+_browsers treat it like a floating element: it hugs the right margin and later_
+_inline content flows alongside on the left. _
 </p>
 
 <br clear="all">
@@ -157,9 +157,9 @@ Compare total times. Hardware is only worth using if it's faster than the softwa
 
 </p>
 <p>
-Because the table is using the old-school <code>align="right"</code> attribute,
-browsers treat it like a floating element: it hugs the right margin and later
-inline content flows alongside on the left.
+_Because the table is using the old-school <code>align="right"</code> attribute,_
+_browsers treat it like a floating element: it hugs the right margin and later_
+_inline content flows alongside on the left._
 </p>
 
 <br clear="all">
@@ -245,9 +245,18 @@ To answer this, we need to identify which part of the mate function is consuming
 
 * Random number generation: Often a perfect candidate for hardware acceleration, especially with FPGA or dedicated chiplets.
 
+#### Using Snkaeviz
 
-Using snkaeviz to get an interactive visualization of the profiler
-![snakeviz](https://github.com/user-attachments/assets/54e48b2f-c4d1-44cc-99b1-93b4a4cedaa0)
+<table align="right">
+  <tr><td align="center">
+    <img src="https://github.com/user-attachments/assets/54e48b2f-c4d1-44cc-99b1-93b4a4cedaa0"
+         title="the mating function where random is called"
+         alt="the mating function where random is called"><br>
+    <em>Figure&nbsp;3 — Using snkaeviz to get an interactive visualization of the profiler</em>
+  </td></tr>
+</table>
+
+
 <br>
 
 After reviewing similar projects and existing models, I concluded that using a chipset with an LFSR (Linear Feedback Shift Register) would be the best way to improve performance in random number–dependent programs. LFSRs are known for generating random-like numbers very quickly in hardware.
@@ -270,12 +279,16 @@ Offloading the random-number generation to a simple, high-throughput LFSR in a F
 Instead of using the random libary, we can replace it with a LSFR to generate the numbers
 Using vibe coding to build a LFSR to plug into the GA.py code so every call to random,random() is driven by the LFSR from PyRTL
   
-![1](https://github.com/user-attachments/assets/4ba70a91-99f8-4a53-873f-fe170e6e4e88)
+!![1](https://github.com/user-attachments/assets/4ba70a91-99f8-4a53-873f-fe170e6e4e88)
 </p>
 
 <br clear="all">
 
+<table align="right">
+  <tr><td>
+
 Tool: PyRTL
+
 ```python
 import pyrtl
 
@@ -298,6 +311,12 @@ def hw_rand():
     return sim.inspect('lfsr_out')
 
 ```
+<br></br>
+  <tr><td align="center">
+    <em>Figure&nbsp;1 — LSFR code by Chatgpt</em>
+  </td></tr>
+</table>
+
 <br clear="all" />
 
 ## Hook it all together
@@ -494,13 +513,37 @@ adding all the T and compare and proof of concept and the project goals are feas
 ## OPENLANE 
 i never used openlan or what it does so i heervy  realed on Chatgpt to walk me step by step
 
-![yosys lfsr](https://github.com/user-attachments/assets/127da52f-d1cb-4f62-8226-3077820e2e02)
 
+<table align="right">
+  <tr><td align="center">
+    <img src= "https://github.com/user-attachments/assets/127da52f-d1cb-4f62-8226-3077820e2e02"
+         title="Figure 1 – GA making a child!"
+         alt="GA mating"><br>
+    <em>Figure&nbsp;1 — GA flowchart</em>
+  </td></tr>
+</table>
+<br>
 
-![spidrawing](https://github.com/user-attachments/assets/5f631954-4d5d-4343-b744-fab0e8541c36)
+<table align="right">
+  <tr><td align="center">
+    <img src= "https://github.com/user-attachments/assets/5f631954-4d5d-4343-b744-fab0e8541c36"
+         title="Figure 1 – GA making a child!"
+         alt="GA mating"><br>
+    <em>Figure&nbsp;1 — GA flowchart</em>
+  </td></tr>
+</table>
+<br clear="all">
 
-![Klayout of spi](https://github.com/user-attachments/assets/1ea5e0c8-108e-480d-9ea5-74db99f6359e)
-
+<table align="right">
+  <tr><td align="center">
+    <img src= "https://github.com/user-attachments/assets/1ea5e0c8-108e-480d-9ea5-74db99f6359e"
+         title="Figure 1 – GA making a child!"
+         alt="GA mating"><br>
+    <em>Figure&nbsp;1 — GA flowchart</em>
+  </td></tr>
+</table>
+<br>
+<br clear="all"/>
 
 
 class notes: and questions to answer on the project:
