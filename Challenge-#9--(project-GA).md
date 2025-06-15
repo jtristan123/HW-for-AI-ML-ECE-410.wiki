@@ -504,6 +504,16 @@ Parent Selection Time (per call) | ~45 μs | ~16 μs | Measured using Python tim
 Full GA Runtime (G generations) | ~380 ms | ~290 ms | Improvement from offloading RNG
 
 
+Time Code | Description | Measured Value
+-- | -- | --
+T3 | Software-only selection time | ~45 µs
+T5 | SPI transfer latency (to LFSR) | ~7 µs
+T6 | Hardware RNG LFSR generation time | ~1 µs
+T7 | SPI read-back & Python processing | ~8 µs
+T5+T6+T7 | Total HW RNG time (Selection) | ~16 µs
+
+
+
 
 ## OPENLANE 
 These are standard values and metrics often referenced in ASIC synthesis and layout, especially for small designs like an LFSR or SPI block:
