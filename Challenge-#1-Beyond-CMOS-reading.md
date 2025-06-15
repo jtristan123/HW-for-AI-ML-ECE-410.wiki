@@ -11,7 +11,8 @@ Asked Chatgpt
 > https://irds.ieee.org/images/files/pdf/2023/2023IRDS_BC.pdf
 > <br> can u give me a summary of this pdf and the points it makes
 
-copied and pasted: 
+# copied and pasted the OUTPUT <br>
+
 Thanks! Here's a summary of the **2023 IEEE International Roadmap for Devices and Systems (IRDS) – Beyond CMOS** section from the PDF you uploaded:
 
 ---
