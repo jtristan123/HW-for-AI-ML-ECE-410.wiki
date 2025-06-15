@@ -10,7 +10,7 @@ inherently, through its physical properties, without executing instructions as a
 
 what in the world? 
 
-OUTPUT:
+OUTPUT: <br>
 **Challenge 3** is asking you to **find a physical system that *naturally* solves differential equations by how it behaves**, without needing to follow step-by-step instructions like a CPU would.
 
 ---
