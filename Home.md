@@ -1,5 +1,5 @@
 # Welcome to the ECE-410-HW-for-AI-ML wiki!
-Hello! This wiki is intended to document everything I produce in this class.
+Hello! This wiki is intended to document everything I produce in class.
 
 <p align="right">
    <img src="https://github.com/user-attachments/assets/2854a634-8f2c-492c-9192-32ffd5ae3bc2" alt="My right-aligned image" />
