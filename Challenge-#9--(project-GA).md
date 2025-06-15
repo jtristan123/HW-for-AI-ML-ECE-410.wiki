@@ -284,71 +284,6 @@ Using vibe coding to build a LFSR to plug into the GA.py code so every call to r
 
 <br clear="all">
 
-<table align="right">
-  <tr><td>
-
-Tool: PyRTL
-
-```python
-import pyrtl
-
-# 1) Define LFSR register and taps (exactly as before)
-lfsr_reg = pyrtl.Register(bitwidth=16, name='lfsr_reg')
-lfsr_out = pyrtl.Output(name='lfsr_out')
-lfsr_out <<= lfsr_reg
-tap15 = lfsr_reg[15]; tap13 = lfsr_reg[13]
-tap12 = lfsr_reg[12]; tap10 = lfsr_reg[10]
-feedback = tap15 ^ tap13 ^ tap12 ^ tap10
-next_state = pyrtl.concat(lfsr_reg[14:0], feedback)
-lfsr_reg.next <<= pyrtl.select_reset(lfsr_reg, pyrtl.Const(0xACE1), next_state)
-
-# 2) Create a simulator for that LFSR
-sim = pyrtl.Simulation()
-
-# 3) Helper to get one fresh 16-bit word per call
-def hw_rand():  
-    sim.step({})                  # tick the LFSR one cycle
-    return sim.inspect('lfsr_out')
-
-```
-<br></br>
-  <tr><td align="center">
-    <em>Figure&nbsp;1 — LSFR code by Chatgpt</em>
-  </td></tr>
-</table>
-
-<br clear="all" />
-
-## Hook it all together
-
-#### Cprofile with LSFR using PyRTL
-
-![lsfrafter](https://github.com/user-attachments/assets/363c1b0a-d39a-46ea-94c0-92b4f5276402)
-
-but a mistake was made here is replacing all random.random and random.choice
-
-```
-Sat May 10 23:02:46 2025    profile_after1.prof
-
-         6284170 function calls (6255459 primitive calls) in 2.503 seconds
-
-   Ordered by: cumulative time
-   List reduced from 488 to 10 due to restriction <10>
-
-   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
-     36/1    0.000    0.000    2.503    2.503 {built-in method builtins.exec}
-        1    0.000    0.000    2.503    2.503 GA_LSFR.py:1(<module>)
-        1    0.006    0.006    2.423    2.423 GA_LSFR.py:70(main)
-    28408    0.019    0.000    2.369    0.000 GA_LSFR.py:28(hw_rand)
-    28408    0.218    0.000    2.317    0.000 C:\Users\Skyline V2\AppData\Local\Programs\Python\Python312\Lib\site-packages\pyrtl\simulation.py:188(step)
-     3780    0.020    0.000    1.731    0.000 GA_LSFR.py:55(mate)
-   482936    0.839    0.000    1.692    0.000 C:\Users\Skyline V2\AppData\Local\Programs\Python\Python312\Lib\site-packages\pyrtl\simulation.py:432(_execute)
-  1278977    0.287    0.000    0.445    0.000 C:\Users\Skyline V2\AppData\Local\Programs\Python\Python312\Lib\site-packages\pyrtl\wire.py:157(__hash__)
-   482936    0.131    0.000    0.238    0.000 C:\Users\Skyline V2\AppData\Local\Programs\Python\Python312\Lib\site-packages\pyrtl\simulation.py:441(<genexpr>)
-   482936    0.140    0.000    0.233    0.000 C:\Users\Skyline V2\AppData\Local\Programs\Python\Python312\Lib\site-packages\pyrtl\simulation.py:422(_sanitize)
-```
-![viz2](https://github.com/user-attachments/assets/e9805cf5-af18-4902-8fcb-02497be8aeb5)
-
 #### LFSR code using PyRTL
 
 <br clear="all">
@@ -400,15 +335,35 @@ In this project, we use a 16-bit LFSR built in PyRTL. It produces a fast, repeat
 
 <br clear="all" />
 
-## verification
-So here is what we did and was verificfy 
-Component | Status
--- | --
-✅ Verilog LFSR | Working & seeded by Python<br>
-✅ SPI Interface | Proper bit-level transfer<br>
-✅ Cocotb Testbench | Clean pass, prints internal states<br>
-✅ GA.py Integration | Uses HW RNG for mating only<br>
-✅ Variable Results | Confirmed randomized behavior across runs<br>
+## Hook it all together
+
+#### Cprofile with LSFR using PyRTL
+
+![lsfrafter](https://github.com/user-attachments/assets/363c1b0a-d39a-46ea-94c0-92b4f5276402)
+
+but a mistake was made here is replacing all random.random and random.choice
+
+```
+Sat May 10 23:02:46 2025    profile_after1.prof
+
+         6284170 function calls (6255459 primitive calls) in 2.503 seconds
+
+   Ordered by: cumulative time
+   List reduced from 488 to 10 due to restriction <10>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+     36/1    0.000    0.000    2.503    2.503 {built-in method builtins.exec}
+        1    0.000    0.000    2.503    2.503 GA_LSFR.py:1(<module>)
+        1    0.006    0.006    2.423    2.423 GA_LSFR.py:70(main)
+    28408    0.019    0.000    2.369    0.000 GA_LSFR.py:28(hw_rand)
+    28408    0.218    0.000    2.317    0.000 C:\Users\Skyline V2\AppData\Local\Programs\Python\Python312\Lib\site-packages\pyrtl\simulation.py:188(step)
+     3780    0.020    0.000    1.731    0.000 GA_LSFR.py:55(mate)
+   482936    0.839    0.000    1.692    0.000 C:\Users\Skyline V2\AppData\Local\Programs\Python\Python312\Lib\site-packages\pyrtl\simulation.py:432(_execute)
+  1278977    0.287    0.000    0.445    0.000 C:\Users\Skyline V2\AppData\Local\Programs\Python\Python312\Lib\site-packages\pyrtl\wire.py:157(__hash__)
+   482936    0.131    0.000    0.238    0.000 C:\Users\Skyline V2\AppData\Local\Programs\Python\Python312\Lib\site-packages\pyrtl\simulation.py:441(<genexpr>)
+   482936    0.140    0.000    0.233    0.000 C:\Users\Skyline V2\AppData\Local\Programs\Python\Python312\Lib\site-packages\pyrtl\simulation.py:422(_sanitize)
+```
+![viz2](https://github.com/user-attachments/assets/e9805cf5-af18-4902-8fcb-02497be8aeb5)
 
 ## Data transfers/communication
 
@@ -483,6 +438,8 @@ endmodule
 
 ## Testing fLow
 
+<tr><td align="center">
+
 below is the flow diagram of all tools to co-simulate the LSFR and SPI using python and verilog
 ```
 You run:           make
@@ -500,6 +457,17 @@ Cocotb executes:
     - test_spi.py (your Python test code)
     - this drives & checks SPI behavior live
 ```
+  </tr></td>
+
+## verification
+So here is what we did and was verificfy 
+Component | Status
+-- | --
+✅ Verilog LFSR | Working & seeded by Python<br>
+✅ SPI Interface | Proper bit-level transfer<br>
+✅ Cocotb Testbench | Clean pass, prints internal states<br>
+✅ GA.py Integration | Uses HW RNG for mating only<br>
+✅ Variable Results | Confirmed randomized behavior across runs<br>
 
 ## Output
 ```
