@@ -438,8 +438,8 @@ endmodule
 
 ## Testing fLow
 
-<table>
-<tr><td align="center">
+<table align="center">
+<tr><td>
 
 below is the flow diagram of all tools to co-simulate the LSFR and SPI using python and verilog
 ```
