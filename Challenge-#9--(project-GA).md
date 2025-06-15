@@ -276,10 +276,10 @@ Offloading the random-number generation to a simple, high-throughput LFSR in a F
 </table>
 
 <p>
+
 Instead of using the random libary, we can replace it with a LSFR to generate the numbers
 Using vibe coding to build a LFSR to plug into the GA.py code so every call to random,random() is driven by the LFSR from PyRTL
-  
-!![1](https://github.com/user-attachments/assets/4ba70a91-99f8-4a53-873f-fe170e6e4e88)
+
 </p>
 
 <br clear="all">
@@ -350,8 +350,10 @@ Sat May 10 23:02:46 2025    profile_after1.prof
 ![viz2](https://github.com/user-attachments/assets/e9805cf5-af18-4902-8fcb-02497be8aeb5)
 
 #### LFSR code using PyRTL
+<table align="right">
+  <tr><td>
 
-16-bit LFSR in PyRTL
+Figure 6 - 16-bit LFSR implemented in PyRTL (generated with help from ChatGPT)
 ```python
 import pyrtl
 
@@ -381,8 +383,23 @@ for cycle in range(100):         # generate 100 random words
 print(random_words[:10])         # first 10 random values
 
 ```
-#### verification
+  </td></tr>
 
+</table>
+
+<p>
+
+In this project, we use a 16-bit LFSR built in PyRTL. It produces a fast, repeating sequence of numbers that look random but are deterministic — perfect for replacing Python’s random() in hardware-friendly ways.
+![LFSR-F16 svg](https://github.com/user-attachments/assets/f88de45f-3e31-43a5-9c27-bfb337853f80)
+
+
+
+</p>
+
+<br clear="all" />
+
+## verification
+So here is what we did and was verificfy 
 Component | Status
 -- | --
 ✅ Verilog LFSR | Working & seeded by Python<br>
