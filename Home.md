@@ -32,6 +32,8 @@ I'm just a roofer, new to AI, machine learning, and hardware, but I'm eager to l
 
 * [Challenge #2 look up and read Chaos paper](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%232-Read-a-paper)
 
+* [Challenge #3 differential equations and using LLMS](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%233-Use-LLMs-and-differential-equations/_edit)
+
 * [Challenge #5 ode solver](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%235-ODE-solver)
 
 * [Challenge #10: Identify bottlenecks using LLM!](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%2310:-Identify-bottlenecks-using-LLM!)
