@@ -438,6 +438,7 @@ endmodule
 
 ## Testing fLow
 
+<table>
 <tr><td align="center">
 
 below is the flow diagram of all tools to co-simulate the LSFR and SPI using python and verilog
@@ -458,8 +459,9 @@ Cocotb executes:
     - this drives & checks SPI behavior live
 ```
   </tr></td>
+</table>
 
-## verification
+## Verification
 So here is what we did and was verificfy 
 Component | Status
 -- | --
