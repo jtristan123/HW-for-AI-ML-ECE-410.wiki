@@ -12,9 +12,8 @@ Hello! This wiki is intended to document everything I produce in class.
 * Spring 25
 
 ## ABOUT ME:
-Hello! My name is Josue T. 
-
-I’m new to AI/ML and hardware, but I’m eager to learn.
+Hello! My name is Josue T. <br>
+I'm just a roofer, new to AI, machine learning, and hardware but I'm eager to learn
 
 # Lets get to work
 
