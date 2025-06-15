@@ -388,9 +388,9 @@ print(random_words[:10])         # first 10 random values
 </table>
 
 <p>
-
 In this project, we use a 16-bit LFSR built in PyRTL. It produces a fast, repeating sequence of numbers that look random but are deterministic — perfect for replacing Python’s random() in hardware-friendly ways.
-![LFSR-F16 svg](https://github.com/user-attachments/assets/f88de45f-3e31-43a5-9c27-bfb337853f80)
+
+![LFSR-F16](https://github.com/user-attachments/assets/e575e2e5-70c1-4412-ae11-57126e446ead)
 
 
 
