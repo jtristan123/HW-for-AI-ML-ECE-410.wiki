@@ -19,7 +19,6 @@ _Learning goals:_
 - [ ]  [Profile/benchmark raw algorithm](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%239--(project-GA)#profilebenchmark-raw-algorithm) 
 - [ ]  where to improve
 - [ ]  [Hw accelerator](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%239--(project-GA)#hw-accelerator)
-- [ ]  [LSFR Verilog (HDL)]
 - [ ]  [Data transfers/communication](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%239--(project-GA)#data-transferscommunication)
 - [ ]  [Hook it all together](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%239--(project-GA)#hook-it-all-together)
 - [ ]  reprofile with HW accelerator
