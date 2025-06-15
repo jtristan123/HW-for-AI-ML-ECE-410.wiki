@@ -350,10 +350,21 @@ Sat May 10 23:02:46 2025    profile_after1.prof
 ![viz2](https://github.com/user-attachments/assets/e9805cf5-af18-4902-8fcb-02497be8aeb5)
 
 #### LFSR code using PyRTL
-<table align="right">
-  <tr><td>
 
+<table align="right">
+  <tr><td align="center">
+Figure 6 - 16-bit LFSR implemented in PyRTL (generated with help from ChatGPT) <br></br>
+
+![LFSR-F16](https://github.com/user-attachments/assets/e575e2e5-70c1-4412-ae11-57126e446ead)
+ </tr></td>
+
+<br></br>
+<br clear="all" />
+
+<table align="right">
+  <td><tr>
 Figure 6 - 16-bit LFSR implemented in PyRTL (generated with help from ChatGPT)
+
 ```python
 import pyrtl
 
@@ -389,10 +400,6 @@ print(random_words[:10])         # first 10 random values
 
 <p>
 In this project, we use a 16-bit LFSR built in PyRTL. It produces a fast, repeating sequence of numbers that look random but are deterministic — perfect for replacing Python’s random() in hardware-friendly ways.
-
-![LFSR-F16](https://github.com/user-attachments/assets/e575e2e5-70c1-4412-ae11-57126e446ead)
-
-
 
 </p>
 
