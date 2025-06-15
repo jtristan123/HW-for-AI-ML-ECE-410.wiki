@@ -30,6 +30,8 @@ I'm just a roofer, new to AI, machine learning, and hardware, but I'm eager to l
 (updated weekly)
 * [Challenge #1 reading Beyond Cmos using Chatgpt](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%231-Beyond-CMOS-reading)
 
+* [Challenge #2 look up and read Chaos paper](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%232-Read-a-paper)
+
 * [Challenge #5 ode solver](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%235-ODE-solver)
 
 * [Challenge #10: Identify bottlenecks using LLM!](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%2310:-Identify-bottlenecks-using-LLM!)
