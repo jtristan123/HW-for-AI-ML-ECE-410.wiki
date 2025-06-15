@@ -24,7 +24,7 @@ _Learning goals:_
 - [ ]  [Hook it all together](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%239--(project-GA)#hook-it-all-together)
 - [ ]  reprofile with HW accelerator
 - [ ]  [results](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%239--(project-GA)#results)
-- [ ]  Future work/inspiration
+- [ ]  [Future work/inspiration](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%239--(project-GA)#future-work)
 </details>
 
 ***
