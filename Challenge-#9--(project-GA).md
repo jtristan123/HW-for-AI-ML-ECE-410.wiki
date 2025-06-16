@@ -12,7 +12,7 @@ _Learning goals:_
 ### Project objectives
 
 <details>
-  <summary> 🏴  Project Objectives&nbsp;—&nbsp;click to expand</summary>
+  <summary> 🏁  Project Objectives&nbsp;—&nbsp;click to expand</summary>
 
 - [ ] [Algorithm overview](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%239--(project-GA)#algorithm-overviewbackground)  
 - [ ]  [Profile/benchmark raw algorithm](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%239--(project-GA)#profilebenchmark-raw-algorithm) 
