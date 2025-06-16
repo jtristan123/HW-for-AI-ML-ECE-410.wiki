@@ -122,11 +122,6 @@ Each generation, through mating and selection, gets closer and closer to the tar
 * If you want access to the code used to simulate the project: (latest version)
  
 #### Tools used:
-* benchmark with **cProfile**, snakeviz plot data
-* Prototype in **PyRTL/MyHDL** for quick functional verification
-* cocotb for the co-simulation
-* Icarus Verilog simluate Verilog 
-* Synthesize with **OpenLane** (ASIC) or vendor tools (FPGA)
 
 <details>
   <summary>💻 Development Environment&nbsp;—&nbsp;click to expand</summary>
