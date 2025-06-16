@@ -19,7 +19,7 @@ _Learning goals:_
 - [ ]  [Hw accelerator](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%239--(project-GA)#hw-accelerator)
 - [ ]  [Data transfers/communication](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%239--(project-GA)#data-transferscommunication)
 - [ ]  [Hook it all together](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%239--(project-GA)#hook-it-all-together)
-- [ ]  reprofile with HW accelerator
+- [ ]  [reprofile with HW accelerator](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%239--(project-GA)#verification)
 - [ ]  [results](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%239--(project-GA)#results)
 - [ ]  [Openlane](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%239--(project-GA)#openlane)
 - [ ]  [Future work/inspiration](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%239--(project-GA)#future-work-and-reflections)
