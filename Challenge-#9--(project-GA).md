@@ -538,6 +538,27 @@ LFSR Output  test_spi4.py[4]: 01100100
                                                         **************************************************************************************
 ```
 above shows co-simute of SW and HW LSFR sending to python five PRNG
+below shows co-simute of SW and HW LSFR with more time infor and the number of RNG called
+```
+HW RNG (mating): 184
+HW RNG (mating): 238
+Generation: 108 String: hello HW410 classW      Fitness: 1
+✅ Done at Generation 109: hello HW410 class!
+total RNG used: 19440
+🕒 Wall time for GA using HW RNG: 0.1070 seconds
+🎲 Seed used for LFSR: 22621
+🧮 Final simulated time: 116030.0 ns
+🕒 Wall time for 500 SPI pulls: 0.4887 seconds
+⚡ Avg time per SPI+LFSR: 0.000977 sec
+116030.00ns INFO     cocotb.regression                  spi_send_receive passed
+116030.00ns INFO     cocotb.regression                  **************************************************************************************
+                                                        ** TEST                          STATUS  SIM TIME (ns)  REAL TIME (s)  RATIO (ns/s) **
+                                                        **************************************************************************************
+                                                        ** test_spi4.spi_send_receive     PASS      116030.00           0.60     194673.36  **
+                                                        **************************************************************************************
+                                                        ** TESTS=1 PASS=1 FAIL=0 SKIP=0             116030.00           0.60     192678.14  **
+                                                        **************************************************************************************
+```
 
 
 
