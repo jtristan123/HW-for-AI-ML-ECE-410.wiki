@@ -193,17 +193,18 @@ Benchmark the full system, including how long hardware takes to send and process
 Compare total times. Hardware is only worth using if it's faster than the software-only version (T3).
 
 </p>
+
 <p>
-_Because the table is using the old-school <code>align="right"</code> attribute,_
-_browsers treat it like a floating element: it hugs the right margin and later_
-_inline content flows alongside on the left._
+
 </p>
 
 <br clear="all">
 
 <p>
-the picture is a better, provide by our weekly codefest shows a better reperatioin of what I'm trying to accpoish
-the timeline on the left is all 100% software with no hw accelerator and the on the right with hw accelerate taking into account the transfer time cost to and from it should take shorter. 
+This picture, provided during our weekly Codefest, offers a clearer representation of what I’m trying to accomplish.
+The timeline on the left side shows a fully software-based implementation with no hardware acceleration.
+The timeline on the right side includes hardware acceleration, factoring in the transfer time to and from the hardware.
+Even with that overhead, the total time is shorter, demonstrating the benefit of offloading specific tasks to hardware.
 </p>
  
 <table align="right">
@@ -267,8 +268,10 @@ _below is the output _cProfile of the GA code by Geeksforgeeks__
 
 * Most of the time is cumulatived at the mate function
 * The profile clearly shows the mate method and its associated random number calls (random.choice, random.random) are the primary candidates for hardware acceleration
-* Taking a closer look at the mate function we can see random.random being called more than a few times and the append function
-* how many times randoms is called and how long it take all and each? find T3
+* Total time spent inside mate() ➝ this is T3 (software-only selection time).
+* How many times random.random() and random.choice() are called.
+* How long each one takes
+* For the scope of this project I just want to foucs on just the random function selecticing the parent
   
 </p>
 </div>
@@ -295,6 +298,10 @@ To answer this, we need to identify which part of the mate function is consuming
 
 
 <br>
+✋ Project Scope Note
+For the scope of this project, I’ve chosen to focus specifically on replacing the random function used during parent selection in the Genetic Algorithm.
+As someone new to AI, hardware, and system design, I didn’t want to overextend myself by tackling the entire algorithm at once.
+My goal is to do it right — even if it's just for one function — and use that as a solid proof of concept for hardware acceleration in AI workflows.
 
 After reviewing similar projects and existing models, I concluded that using a chipset with an LFSR (Linear Feedback Shift Register) would be the best way to improve performance in random number–dependent programs. LFSRs are known for generating random-like numbers very quickly in hardware.
 
