@@ -102,20 +102,9 @@ Each generation, through mating and selection, gets closer and closer to the tar
 
 ***
 
-<details>
-  <summary>📂 Project Objectives&nbsp;—&nbsp;click to expand</summary>
 
-&nbsp; :white_check_mark: [Algorithm overview](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%239--(project-GA)#algorithm-overviewbackground)  
-- [ ]  [Profile/benchmark raw algorithm](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%239--(project-GA)#profilebenchmark-raw-algorithm) 
-- [ ]  where to improve
-- [ ]  [Hw accelerator](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%239--(project-GA)#hw-accelerator)
-- [ ]  Verilog stuff (HDL) / waveforms 
-- [ ]  SPI commutions input/output
-- [ ]  Hook it all together
-- [ ]  reprofile
-- [ ]  results
-- [ ]  future
-</details>
+
+***
 
 ## ⏸️  Before you start... guide
 * Install tools - Vscode, python 3.11, verilog icarus
