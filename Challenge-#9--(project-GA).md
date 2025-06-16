@@ -521,6 +521,11 @@ Component | Status
 ✅ Variable Results | Confirmed randomized behavior across runs<br>
 
 ## Output
+
+<table align="center">
+<tr><td>
+
+above shows co-simute of SW and HW LSFR sending to python five PRNG
 ```
 Seeded LFSR with: 00001100
 LFSR Output  test_spi4.py[0]: 00001100
@@ -537,7 +542,10 @@ LFSR Output  test_spi4.py[4]: 01100100
                                                         ** TESTS=1 PASS=1 FAIL=0 SKIP=0               1070.00           0.01     190731.38  **
                                                         **************************************************************************************
 ```
-above shows co-simute of SW and HW LSFR sending to python five PRNG
+  </tr></td>
+</table>
+
+
 
 
 <table align="center">
