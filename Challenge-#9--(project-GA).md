@@ -129,6 +129,23 @@ Each generation, through mating and selection, gets closer and closer to the tar
 * Synthesize with **OpenLane** (ASIC) or vendor tools (FPGA)
 
 <details>
+  <summary>💻 Development Environment&nbsp;—&nbsp;click to expand</summary>
+
+🧰 Tool / Platform | 🔍 Description
+-- | --
+VS Code 🧠 | Code editor and terminal interface
+Ubuntu (WSL2) 🐧 | Linux environment on Windows
+Docker 🐳 | Used to run OpenLane and toolchains in containers
+OpenLane 🏭 | RTL-to-GDSII digital ASIC design flow
+Magic VLSI 🧙‍♂️ | Layout visualization, DRC/LVS checks
+KLayout 🗺️ | GDSII viewer and layout inspection
+GTKWave 📈 | Simulation waveform viewer
+Icarus Verilog 🛠️ | Verilog simulator used with Cocotb
+
+</details>
+
+
+<details>
   <summary>🐍 Python Libraries&nbsp;—&nbsp;click to expand</summary>
 
 📚 Library | 💡 Purpose | 🔧 Install Command
