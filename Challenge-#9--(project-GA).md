@@ -485,7 +485,7 @@ endmodule
 To improve randomness and reduce predictability, I used software to feed a fresh random seed into the LFSR before starting each run.
 This makes the output less pseudo-random and more dynamic, even though the LFSR itself is deterministic.
 
-## Testing fLow
+## Testing flow
 
 <table align="center">
 <tr><td>
@@ -538,7 +538,12 @@ LFSR Output  test_spi4.py[4]: 01100100
                                                         **************************************************************************************
 ```
 above shows co-simute of SW and HW LSFR sending to python five PRNG
-below shows co-simute of SW and HW LSFR with more time infor and the number of RNG called
+
+
+<table align="center">
+<tr><td>
+
+Figure X – Performance Summary of SPI-LFSR Hardware RNG Integration in GA Simulation
 ```
 HW RNG (mating): 184
 HW RNG (mating): 238
@@ -559,8 +564,10 @@ total RNG used: 19440
                                                         ** TESTS=1 PASS=1 FAIL=0 SKIP=0             116030.00           0.60     192678.14  **
                                                         **************************************************************************************
 ```
+  </tr></td>
+</table>
 
-
+This figure displays the outcome of a cocotb-based simulation that integrates a hardware-modeled LFSR random number generator with an SPI interface. The Genetic Algorithm (GA) uses 8-bit values obtained over SPI for parent selection only.
 
 ## Results 
 After completing synthesis and physical design in OpenLane, we collected the following results for the integrated spi_lfsr design, generated and tested with guidance from ChatGPT. The goal was to prove that offloading parent selection to hardware using a 16-bit LFSR via SPI would improve runtime efficiency in a Genetic Algorithm (GA)
