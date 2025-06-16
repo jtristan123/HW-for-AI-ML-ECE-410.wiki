@@ -30,10 +30,9 @@ _Learning goals:_
 
 
 ## Algorithm overview/background
-#### The code
-_(here i talk about the code)_
 
 Genetic Algorithms are a type of evolutionary algorithm inspired by the process of natural selection. They are commonly used to solve optimization and search problems<br>
+#### The code can be found at this link
 [Geeksforgeeks.org provided the genetic algorithms background and information](https://www.geeksforgeeks.org/genetic-algorithms/)
 
 <table align="right">
@@ -91,9 +90,7 @@ Each generation, through mating and selection, gets closer and closer to the tar
 </p>
 
 <p>
-_Because the table is using the old-school <code>align="right"</code> attribute,_
-_browsers treat it like a floating element: it hugs the right margin and later_
-_inline content flows alongside on the left. _
+
 </p>
 
 <br clear="all">
