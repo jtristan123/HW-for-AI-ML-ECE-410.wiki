@@ -46,8 +46,9 @@ I'm just a roofer with a dream, new to AI, machine learning, and hardware, but I
 * [Challenge #25 SPI interface](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%2325-SPI-interface)
 * [Challenge #26 BrainChip write-up](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%2326-BrainChip)
 * [Challenge #28 simulate a memristor](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%2328:-Model-and-simulate-a-memristor)
-## Project GA related challenges
-* [Challenge #9,12,29 (project)](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%239--(project-GA))
+## Project GA and it's related challenges
+
+* [Challenge #9,12,29 (PROJECT GA HERE!!!)](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Project-GA)
 * [Challenge #12 picking tools (project GA) done just need to upload ](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%2312-Picking-Tools-(project-GA))
 * [Challenge #29 hello doc (project GA) done just need to upload ](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%2312-Picking-Tools-(project-GA))
   </p>
