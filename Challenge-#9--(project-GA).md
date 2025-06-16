@@ -128,9 +128,10 @@ Each generation, through mating and selection, gets closer and closer to the tar
 * Icarus Verilog simluate Verilog 
 * Synthesize with **OpenLane** (ASIC) or vendor tools (FPGA)
 
-#### files used can be found in github under together
+#### 📂 All project files are available in the GitHub repo [here](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/tree/main/together)
 <details>
   <summary>📂 Project files&nbsp;—&nbsp;click to expand</summary>
+
 🧩 Module | 🔍 Description
 -- | --
 pyrtl_lfsr.v | Verilog version of 16-bit LFSR (from PyRTL design)
