@@ -154,9 +154,10 @@ snakeviz 🐍👁️ | Visual browser-based profiler UI for cProfile | pip insta
 
 </details>
 
-#### 📂 All project files are available in the GitHub repo [here](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/tree/main/together)
 <details>
   <summary>📂 Project files made using ChatGPT&nbsp;—&nbsp;click to expand</summary>
+
+📂 All project files are available in the GitHub repo [here](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/tree/main/together)
 
 🧩 Module | 🔍 Description
 -- | --
