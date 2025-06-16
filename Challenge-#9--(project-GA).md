@@ -384,9 +384,16 @@ In this project, we use a 16-bit LFSR built in PyRTL. It produces a fast, repeat
 
 #### Cprofile with LSFR using PyRTL
 
-![lsfrafter](https://github.com/user-attachments/assets/363c1b0a-d39a-46ea-94c0-92b4f5276402)
+<table align="right">
+  <tr><td align="center">
+    <img src="https://github.com/user-attachments/assets/363c1b0a-d39a-46ea-94c0-92b4f5276402"
+         title="before/after HW improvement<br>source codefest #12"
+         alt="before/after HW improvement<br>source codefest #12"><br>
+    <em>Figure&nbsp;3 — before/after HW improvement<br>source codefest #12</em>
+  </td></tr>
+</table>
 
-but a mistake was made here is replacing all random.random and random.choice
+but a mistake was made here is replacing all random.random and random.choice, I didnt want to replace all the randoms
 
 ```
 Sat May 10 23:02:46 2025    profile_after1.prof
@@ -408,7 +415,15 @@ Sat May 10 23:02:46 2025    profile_after1.prof
    482936    0.131    0.000    0.238    0.000 C:\Users\Skyline V2\AppData\Local\Programs\Python\Python312\Lib\site-packages\pyrtl\simulation.py:441(<genexpr>)
    482936    0.140    0.000    0.233    0.000 C:\Users\Skyline V2\AppData\Local\Programs\Python\Python312\Lib\site-packages\pyrtl\simulation.py:422(_sanitize)
 ```
-![viz2](https://github.com/user-attachments/assets/e9805cf5-af18-4902-8fcb-02497be8aeb5)
+
+<table align="right">
+  <tr><td align="center">
+    <img src="https://github.com/user-attachments/assets/e9805cf5-af18-4902-8fcb-02497be8aeb5"
+         title="before/after HW improvement<br>source codefest #12"
+         alt="before/after HW improvement<br>source codefest #12"><br>
+    <em>Figure&nbsp;3 — before/after HW improvement<br>source codefest #12</em>
+  </td></tr>
+</table>
 
 ## Data transfers/communication
 
