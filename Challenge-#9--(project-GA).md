@@ -395,6 +395,10 @@ In this project, we use a 16-bit LFSR built in PyRTL. It produces a fast, repeat
 
 but a mistake was made here is replacing all random.random and random.choice, I didnt want to replace all the randoms
 
+<table align="center">
+<tr><td>
+
+below is the flow diagram of all tools to co-simulate the LSFR and SPI using python and verilog
 ```
 Sat May 10 23:02:46 2025    profile_after1.prof
 
@@ -415,6 +419,8 @@ Sat May 10 23:02:46 2025    profile_after1.prof
    482936    0.131    0.000    0.238    0.000 C:\Users\Skyline V2\AppData\Local\Programs\Python\Python312\Lib\site-packages\pyrtl\simulation.py:441(<genexpr>)
    482936    0.140    0.000    0.233    0.000 C:\Users\Skyline V2\AppData\Local\Programs\Python\Python312\Lib\site-packages\pyrtl\simulation.py:422(_sanitize)
 ```
+  </tr></td>
+</table>
 
 <table align="right">
   <tr><td align="center">
