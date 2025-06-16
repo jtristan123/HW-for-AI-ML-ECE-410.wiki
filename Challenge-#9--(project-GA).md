@@ -686,9 +686,16 @@ GLB_RT_MAXLAYER | 5 | Max metal layer used for routing
 ✅ Hardware acceleration is only worthwhile if T5 + T6 + T7 < T3, which was achieved.
 
 
-### Future work
+### Future work and reflections:
+📚 What I Learned
+I learned how to build a working hardware accelerator pipeline from scratch — starting in Python and PyRTL, and ending with a physically laid out ASIC in OpenLane.
 
+I now understand the value of profiling (cProfile + snakeviz) to find real bottlenecks before diving into hardware.
 
+I gained experience writing Cocotb testbenches, simulating SPI, and verifying logic at both RTL and layout levels.
 
+Most importantly, I learned that focusing on one well-defined function (like parent selection) made hardware design feel manageable
+
+This project started with curiosity and no prior OpenLane or ASIC experience. With help from ChatGPT and open-source tools, I now have a complete, working proof-of-concept and I’m excited to keep learning and building from here! 
 
 
