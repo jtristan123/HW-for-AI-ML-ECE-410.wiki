@@ -22,7 +22,7 @@ _Learning goals:_
 - [ ]  reprofile with HW accelerator
 - [ ]  [results](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%239--(project-GA)#results)
 - [ ]  [Openlane](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%239--(project-GA)#openlane)
-- [ ]  [Future work/inspiration](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%239--(project-GA)#future-work)
+- [ ]  [Future work/inspiration](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%239--(project-GA)#future-work-and-reflections)
 </details>
 
 ***
