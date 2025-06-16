@@ -78,7 +78,7 @@ flowchart LR
     <img src="https://github.com/user-attachments/assets/51ef10e1-c081-405a-a747-92be5e6f142a"
          title="Figure 2 – Output!"
          alt="output"><br>
-    <em>Figure&nbsp;1 — GA.py Output</em>
+    <em>Figure&nbsp;2 — GA.py Output</em>
   </td></tr>
 </table>
 
@@ -96,7 +96,9 @@ Each generation, through mating and selection, gets closer and closer to the tar
 <br clear="all">
 
 <p>
+
 #### Now that we know bit about the code, lets try to improve it using hardware!
+
 </p>
 
 ***
@@ -173,9 +175,9 @@ Makefile | Makefile for running Cocotb simulations with Icarus
 <table align="right">
   <tr><td align="center">
     <img src="https://github.com/user-attachments/assets/33623d0b-769c-4052-a0ab-698c6c630956"
-         title="Figure 2 – Shows Sw and HW acceleration"
+         title="Figure 3 – Shows Sw and HW acceleration"
          alt="software with HW acceleration"><br>
-    <em>Figure&nbsp;2 — Shows HW acceleration only <br> worth if T3 > T5 + T7 + T6</em>
+    <em>Figure&nbsp;3 — Shows HW acceleration only <br> worth if T3 > T5 + T7 + T6</em>
   </td></tr>
 </table>
 
@@ -212,7 +214,7 @@ Even with that overhead, the total time is shorter, demonstrating the benefit of
     <img src="https://github.com/user-attachments/assets/4ba70a91-99f8-4a53-873f-fe170e6e4e88"
          title="before/after HW improvement<br>source codefest #12"
          alt="before/after HW improvement<br>source codefest #12"><br>
-    <em>Figure&nbsp;3 — before/after HW improvement<br>source codefest #12</em>
+    <em>Figure&nbsp;4 — before/after HW improvement<br>source codefest #12</em>
   </td></tr>
 </table>
 
@@ -229,7 +231,7 @@ _below is the output _cProfile of the GA code by Geeksforgeeks__
 <table align="center" border="1" cellspacing="0" cellpadding="6">
 </td></tr> 
    
-<td align="center"><em>Figure&nbsp;3 — cProfile output</em> 
+<td align="center"><em>Figure&nbsp;5 — cProfile output</em> 
 </td>
 
 <tr><td>
@@ -260,7 +262,7 @@ _below is the output _cProfile of the GA code by Geeksforgeeks__
     <img src="https://github.com/user-attachments/assets/205b2b8f-18c4-4e62-9096-9f45b89420aa"
          title="the mating function where random is called"
          alt="the mating function where random is called"><br>
-    <em>Figure&nbsp;3 — the mating function where random is called</em>
+    <em>Figure&nbsp;6 — the mating function where random is called</em>
   </td></tr>
 </table>
 
@@ -292,7 +294,7 @@ To answer this, we need to identify which part of the mate function is consuming
     <img src="https://github.com/user-attachments/assets/54e48b2f-c4d1-44cc-99b1-93b4a4cedaa0"
          title="the mating function where random is called"
          alt="the mating function where random is called"><br>
-    <em>Figure&nbsp;3 — Using snkaeviz to get an interactive visualization of the profiler</em>
+    <em>Figure&nbsp;7 — Using snkaeviz to get an interactive visualization of the profiler</em>
   </td></tr>
 </table>
 
@@ -314,9 +316,9 @@ Offloading the random-number generation to a simple, high-throughput LFSR in a F
 <table align="right">
   <tr><td align="center">
     <img src= "https://github.com/user-attachments/assets/21af2196-158f-4c1d-9634-267006083b47"
-         title="Figure 1 – GA making a child!"
-         alt="GA mating"><br>
-    <em>Figure&nbsp;1 — GA flowchart</em>
+         title="Figure 1 – LFSR in chiplet!"
+         alt="LFSR in chiplet"><br>
+    <em>Figure&nbsp;8 — LFSR in chiplet</em>
   </td></tr>
 </table>
 
@@ -336,7 +338,7 @@ Using vibe coding to build a LFSR to plug into the GA.py code so every call to r
 <table align="right">
   <tr><td>
 
-Figure 6 - 16-bit LFSR implemented in PyRTL (generated with help from ChatGPT)
+Figure 9 - 16-bit LFSR implemented in PyRTL (generated with help from ChatGPT)
 
 ```python
 import pyrtl
@@ -369,7 +371,7 @@ print(random_words[:10])         # first 10 random values
 ```
 <br></br>
   <tr><td align="center">
-    <em>Figure&nbsp;1 — LSFR code by Chatgpt</em>
+    <em>Figure&nbsp;9 — LSFR code by Chatgpt</em>
   </td></tr>
 </table>
 
@@ -387,9 +389,9 @@ In this project, we use a 16-bit LFSR built in PyRTL. It produces a fast, repeat
 <table align="right">
   <tr><td align="center">
     <img src="https://github.com/user-attachments/assets/363c1b0a-d39a-46ea-94c0-92b4f5276402"
-         title="before/after HW improvement<br>source codefest #12"
-         alt="before/after HW improvement<br>source codefest #12"><br>
-    <em>Figure&nbsp;3 — before/after HW improvement<br>source codefest #12</em>
+         title="Cprofile with LSFR using PyRTL"
+         alt="Cprofile with LSFR using PyRTL"><br>
+    <em>Figure&nbsp;10 — Cprofile with LSFR using PyRTL</em>
   </td></tr>
 </table>
 
@@ -425,9 +427,9 @@ Sat May 10 23:02:46 2025    profile_after1.prof
 <table align="right">
   <tr><td align="center">
     <img src="https://github.com/user-attachments/assets/e9805cf5-af18-4902-8fcb-02497be8aeb5"
-         title="before/after HW improvement<br>source codefest #12"
-         alt="before/after HW improvement<br>source codefest #12"><br>
-    <em>Figure&nbsp;3 — before/after HW improvement<br>source codefest #12</em>
+         title="ga.py with LSFR snakeviz"
+         alt="ga.py with LSFR snakeviz"><br>
+    <em>Figure&nbsp;11 — ga.py with LSFR snakeviz</em>
   </td></tr>
 </table>
 
@@ -511,7 +513,8 @@ This makes the output less pseudo-random and more dynamic, even though the LFSR 
 <table align="center">
 <tr><td>
 
-below is the flow diagram of all tools to co-simulate the LSFR and SPI using python and verilog
+<em>Figure&nbsp;11 — below is the flow diagram of all tools to co-simulate the LSFR and SPI using python and verilog</em>
+
 ```
 You run:           make
         ↓
@@ -546,7 +549,7 @@ Component | Status
 <table align="center">
 <tr><td>
 
-above shows co-simute of SW and HW LSFR sending to python five PRNG
+<em>Figure&nbsp;13 — Below shows co-simute of SW and HW LSFR sending to python five PRNG </em>
 ```
 Seeded LFSR with: 00001100
 LFSR Output  test_spi4.py[0]: 00001100
@@ -572,7 +575,7 @@ LFSR Output  test_spi4.py[4]: 01100100
 <table align="center">
 <tr><td>
 
-Figure X – Performance Summary of SPI-LFSR Hardware RNG Integration in GA Simulation
+Figure 14 – Improved Performance Summary of SPI-LFSR Hardware RNG Integration in GA Simulation
 ```
 HW RNG (mating): 184
 HW RNG (mating): 238
@@ -620,15 +623,16 @@ T5+T6+T7 | Total HW RNG time (Selection) | ~16 µs
 
 ## OPENLANE 
 These are standard values and metrics often referenced in ASIC synthesis and layout, especially for small designs like an LFSR or SPI block:
-i never used openlan or what it does so i heervy  realed on Chatgpt to walk me step by step
-
+I had never used OpenLane before, so I heavily relied on ChatGPT to walk me through each step of the digital ASIC flow.
+From synthesis to GDSII generation, I followed ChatGPT’s step-by-step instructions, including recommended settings for clock period, placement density, and routing layers.
+This allowed me to complete a full RTL-to-layout implementation of my spi_lfsr design, even as a first-time user.
 
 <table align="right">
   <tr><td align="center">
     <img src= "https://github.com/user-attachments/assets/127da52f-d1cb-4f62-8226-3077820e2e02"
-         title="Figure 1 – GA making a child!"
-         alt="GA mating"><br>
-    <em>Figure&nbsp;1 — GA flowchart</em>
+         title="yosys flowchart for lfsr, I think it looks cool"
+         alt="yosys flowchart for lfsr, I think it looks cool"><br>
+    <em>Figure&nbsp;15 — yosys flowchart for lfsr, I think it looks cool</em>
   </td></tr>
 </table>
 <br>
@@ -636,9 +640,9 @@ i never used openlan or what it does so i heervy  realed on Chatgpt to walk me s
 <table align="right">
   <tr><td align="center">
     <img src= "https://github.com/user-attachments/assets/5f631954-4d5d-4343-b744-fab0e8541c36"
-         title="Figure 1 – GA making a child!"
-         alt="GA mating"><br>
-    <em>Figure&nbsp;1 — GA flowchart</em>
+         title="Figure 1 – yosys flowchart for SPI 16 bit, I think it looks cool too"
+         alt="yosys flowchart for SPI 16 bit, I think it looks cool too"><br>
+    <em>Figure&nbsp;16 — yosys flowchart for SPI 16 bit, I think it looks cool too</em>
   </td></tr>
 </table>
 <br clear="all">
@@ -646,9 +650,9 @@ i never used openlan or what it does so i heervy  realed on Chatgpt to walk me s
 <table align="right">
   <tr><td align="center">
     <img src= "https://github.com/user-attachments/assets/1ea5e0c8-108e-480d-9ea5-74db99f6359e"
-         title="Figure 1 – GA making a child!"
-         alt="GA mating"><br>
-    <em>Figure&nbsp;1 — GA flowchart</em>
+         title="phusical layout"
+         alt="Klayout"><br>
+    <em>Figure&nbsp;17 — physical layout of the spi_lfsr design as generated by OpenLane and viewed in KLayout!</em>
   </td></tr>
 </table>
 <br>
