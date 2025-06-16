@@ -688,13 +688,14 @@ GLB_RT_MAXLAYER | 5 | Max metal layer used for routing
 
 ### Future work and reflections:
 📚 What I Learned
-I learned how to build a working hardware accelerator pipeline from scratch — starting in Python and PyRTL, and ending with a physically laid out ASIC in OpenLane.
 
-I now understand the value of profiling (cProfile + snakeviz) to find real bottlenecks before diving into hardware.
+1. how to build a working hardware accelerator pipeline from scratch, starting in Python and PyRTL, and ending with a physically laid out ASIC in OpenLane.
 
-I gained experience writing Cocotb testbenches, simulating SPI, and verifying logic at both RTL and layout levels.
+2. I now understand the value of profiling (cProfile + snakeviz) to find real bottlenecks before diving into hardware.
 
-Most importantly, I learned that focusing on one well-defined function (like parent selection) made hardware design feel manageable
+3. I gained experience writing Cocotb testbenches, simulating SPI, and verifying logic at both RTL and layout levels.
+
+4. Most importantly, I learned that focusing on one well-defined function (like parent selection) made hardware design feel manageable
 
 This project started with curiosity and no prior OpenLane or ASIC experience. With help from ChatGPT and open-source tools, I now have a complete, working proof-of-concept and I’m excited to keep learning and building from here! 
 
