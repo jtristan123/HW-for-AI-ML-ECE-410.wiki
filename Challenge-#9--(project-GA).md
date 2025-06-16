@@ -105,7 +105,7 @@ Each generation, through mating and selection, gets closer and closer to the tar
 ## ⏸️  Before you start... guide
 * Install tools - Vscode, python 3.11, verilog icarus
 * Setting up work-flow
-* If you want access to the code used to simulate the project: (latest version)
+* If you want access to the code used to simulate the project 👇
  
 #### Tools used:
 
