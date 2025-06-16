@@ -9,7 +9,7 @@ Hello! This wiki is intended to document everything I produce in class.
 
 ## ABOUT ME:
 Hello! My name is Josue T. <br>
-I'm just a roofer, new to AI, machine learning, and hardware, but I'm eager to learn
+I'm just a roofer with a dream, new to AI, machine learning, and hardware, but I'm eager to learn
 
 # Lets get to work
 
