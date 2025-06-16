@@ -76,7 +76,7 @@ flowchart LR
 <table align="right">
   <tr><td align="center">
     <img src="https://github.com/user-attachments/assets/51ef10e1-c081-405a-a747-92be5e6f142a"
-         title="Figure 1 – Output!"
+         title="Figure 2 – Output!"
          alt="output"><br>
     <em>Figure&nbsp;1 — GA.py Output</em>
   </td></tr>
@@ -85,7 +85,7 @@ flowchart LR
 <p>
 
 On the right is the output from the base Genetic Algorithm code, showing the child with the highest fitness score.<br>
-Each generation, through mating and selection, gets closer and closer to the target solution.
+Each generation, through mating and selection, gets closer and closer to the target solution (Target = Hello HW410 Class!).
 
 </p>
 
@@ -117,7 +117,7 @@ Each generation, through mating and selection, gets closer and closer to the tar
 </details>
 
 ## ⏸️  Before you start... guide
-* Installing tools
+* Install tools - Vscode, python 3.11, verilog icarus
 * Setting up work-flow
 * If you want access to the code used to simulate the project: (latest version)
  
@@ -127,6 +127,19 @@ Each generation, through mating and selection, gets closer and closer to the tar
 * cocotb for the co-simulation
 * Icarus Verilog simluate Verilog 
 * Synthesize with **OpenLane** (ASIC) or vendor tools (FPGA)
+
+#### files used can be found in github under together
+<details>
+  <summary>📂 Project files&nbsp;—&nbsp;click to expand</summary>
+🧩 Module | 🔍 Description
+-- | --
+pyrtl_lfsr.v | Verilog version of 16-bit LFSR (from PyRTL design)
+spi_slave3.v | Verilog SPI slave module for communication
+test_spi4.py | Cocotb testbench for verifying SPI ↔ LFSR interaction
+GA.py | Genetic Algorithm using hardware RNG via SPI
+Makefile.sim | Makefile for running Cocotb simulations with Icarus
+
+</details>
 
 ## Project goal
 <table align="right">
