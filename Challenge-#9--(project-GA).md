@@ -102,10 +102,6 @@ Each generation, through mating and selection, gets closer and closer to the tar
 
 ***
 
-
-
-***
-
 ## ⏸️  Before you start... guide
 * Install tools - Vscode, python 3.11, verilog icarus
 * Setting up work-flow
