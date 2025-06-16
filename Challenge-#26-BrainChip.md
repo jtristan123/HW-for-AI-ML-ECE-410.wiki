@@ -15,3 +15,20 @@ approach to GPUs and other neuromorphic chips that we have seen in class.
 * And one advantage of TENNs is that we don’t actually suffer from this sequential sort of blockade because we have a—we admit like a parallel form for our network. So, in some sense, I guess our network is a recurrent network that can also overcome the limitations of traditional nonlinear recurrent networks.
 * But I guess the core difference between Mamba and TENNs is that Mamba uses internal state as well, but their internal state is actually expanded—meaning that they have a very large internal state bank. So this is very good for GPU inference, obviously, as proven by their recent popularity—they can do large language modeling very well, especially for hybrid models, due to their large internal state bank. But one of the disadvantages is that this is very poorly supported for edge inference, because you have to maintain all these large states and they have to continuously evolve them, which is not amenable for lightweight compute.
 What’s the difference between an event and a spike? A spike is usually defined as a single value—either the appearance of something (a one) or non-appearance (a zero). An event could also carry information additional to that zero or one; it can carry the activation level, say, of a previous neuron.
+
+BTW I asked Chatgpt to make a table to compare the other chips we seen
+chatgot: 
+> make me a talbe that goes with it
+
+Feature / System | BrainChip Akida | GPUs (e.g., NVIDIA) | Intel Loihi / IBM TrueNorth
+-- | -- | -- | --
+Type | Neuromorphic (event-based) chip | Traditional AI hardware (parallel compute) | Neuromorphic (spiking neural networks)
+Power Usage | Very low (edge-optimized) | High | Low
+Processing Style | Continuous, event-based | Batch-based | Event-based
+Target Applications | Real-time: voice, gesture, eye tracking | Heavy workloads: vision, LLMs, simulation | Research: brain-inspired tasks
+Memory / State | Maintains internal state (TENNs) | Stateless unless explicitly modeled | Spike-driven memory (neuron-like)
+Ease of Training | Relatively simple | Requires high compute & large data | Complex (SNNs are harder to train)
+Biological Inspiration | Moderate (temporal context awareness) | Low | High (models neurons and spikes closely)
+Best Use Case | Embedded AI at the edge | Cloud/data center AI | Experimental neuromorphic research
+
+
