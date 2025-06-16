@@ -128,9 +128,23 @@ Each generation, through mating and selection, gets closer and closer to the tar
 * Icarus Verilog simluate Verilog 
 * Synthesize with **OpenLane** (ASIC) or vendor tools (FPGA)
 
+<details>
+  <summary>🐍 Python Libraries&nbsp;—&nbsp;click to expand</summary>
+
+📚 Library | 💡 Purpose | 🔧 Install Command
+-- | -- | --
+pyrtl 🛠️ | Python RTL modeling (used for 16-bit LFSR) | pip install pyrtl
+cocotb 🧪 | Python testbench framework for Verilog | pip install cocotb
+matplotlib 📊 | Timing graphs and benchmark plots | pip install matplotlib
+numpy ➕ | Numerical analysis for timing and statistics | pip install numpy
+cProfile ⏱️ | Built-in Python profiler for performance analysis | (included with Python)
+snakeviz 🐍👁️ | Visual browser-based profiler UI for cProfile | pip install snakeviz
+
+</details>
+
 #### 📂 All project files are available in the GitHub repo [here](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/tree/main/together)
 <details>
-  <summary>📂 Project files&nbsp;—&nbsp;click to expand</summary>
+  <summary>📂 Project files made using ChatGPT&nbsp;—&nbsp;click to expand</summary>
 
 🧩 Module | 🔍 Description
 -- | --
@@ -138,7 +152,7 @@ pyrtl_lfsr.v | Verilog version of 16-bit LFSR (from PyRTL design)
 spi_slave3.v | Verilog SPI slave module for communication
 test_spi4.py | Cocotb testbench for verifying SPI ↔ LFSR interaction
 GA.py | Genetic Algorithm using hardware RNG via SPI
-Makefile.sim | Makefile for running Cocotb simulations with Icarus
+Makefile | Makefile for running Cocotb simulations with Icarus
 
 </details>
 
