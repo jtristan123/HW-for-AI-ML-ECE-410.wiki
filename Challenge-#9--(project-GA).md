@@ -12,7 +12,7 @@ _Learning goals:_
 ### Project objectives
 
 <details>
-  <summary>📂 Project Objectives&nbsp;—&nbsp;click to expand</summary>
+  <summary> 🏴  Project Objectives&nbsp;—&nbsp;click to expand</summary>
 
 - [ ] [Algorithm overview](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%239--(project-GA)#algorithm-overviewbackground)  
 - [ ]  [Profile/benchmark raw algorithm](https://github.com/jtristan123/HW-for-AI-ML-ECE-410/wiki/Challenge-%239--(project-GA)#profilebenchmark-raw-algorithm) 
@@ -298,7 +298,8 @@ To answer this, we need to identify which part of the mate function is consuming
 
 
 <br>
-✋ Project Scope Note
+
+#### ✋ Project Scope Notes
 For the scope of this project, I’ve chosen to focus specifically on replacing the random function used during parent selection in the Genetic Algorithm.
 As someone new to AI, hardware, and system design, I didn’t want to overextend myself by tackling the entire algorithm at once.
 My goal is to do it right — even if it's just for one function — and use that as a solid proof of concept for hardware acceleration in AI workflows.
