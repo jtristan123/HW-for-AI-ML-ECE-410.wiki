@@ -635,59 +635,20 @@ STD_CELL_LIBRARY | sky130_fd_sc_hd | Standard cell library (Sky130)
 SYNTH_STRATEGY | AREA 0 or DELAY 1 | Synthesis optimization priority
 GLB_RT_MAXLAYER | 5 | Max metal layer used for routing
 
-✅ Proof of Concept Success
-This project proves that:
+#### ✅ Proof of Concept Success
 
-⚡ Offloading selection-only RNG to hardware reduces execution time.
+✅ Offloading selection-only RNG to hardware reduces execution time.
 
-🧬 LFSR is a valid, low-cost solution for random number generation in embedded GAs.
+✅ LFSR is a valid, low-cost solution for random number generation in embedded GAs.
 
-🛠️ The SPI + LFSR module is small, power-efficient, and timing-clean at 100 MHz.
+✅ The SPI + LFSR module is small, power-efficient, and timing-clean at 100 MHz.
 
-📉 Hardware acceleration is only worthwhile if T5 + T6 + T7 < T3, which was achieved.
-
-
-
-class notes: and questions to answer on the project:
-### What does LSFR do?
-### how will I built that chip?
-### HW/SW boundard
-### go beyond the AGRLO
-### GPU/TPU HW/SW co-design 
-### what do u want to improve? speed? 
-### make a generic block diargam for the chips/LSFR
-### a block input/output ALU but u need a memory and data transfer between and that's not what we won, and we don't have parailsim. how about a crossbar? what? some data conversation and other blocks the crossbar is one of the core iengdiens, spikingneruonetwork 
-all are event based 
-what is the fast u can run the hw
-get the numbers for your blocks it is fast doesn't work for data size I have
-explore the limit of what u can do what u cant do
-how much time cal the troughtput 
-and intergate the commotion interface SPI BUS and more hand waving make some assumionts get a number both input/output 
-add up all these numbers 
-that checks all the boxes
-
+✅ Hardware acceleration is only worthwhile if T5 + T6 + T7 < T3, which was achieved.
 
 
 ### Future work
-The mate function High-Level Block Diagram (Draw by Chatgpt)
-this is the block diagram of the mate algorithm and how it generates a new child
-```       
-          ┌─────────┐      ┌───────────────┐      ┌───────────┐
-Parent1 → │ Register│─────▶│               │─────▶│           │
-          └─────────┘      │               │       │           │
-                           │   Gene-by-Gene│       │           │
-          ┌─────────┐      │   Processing  │       │ Child Reg │
-Parent2 → │ Register│─────▶│     Unit      │─────▶│           │
-          └─────────┘      │               │       └───────────┘
-                           │               │
-                           └───────────────┘
-                                    ▲
-                                    │
-                              ┌──────────┐
-                              │  RNG     │
-                              └──────────┘
 
-```
+
 
 
 
